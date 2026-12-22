@@ -1,53 +1,44 @@
 {
  "ai": {
-  "calls": 8,
-  "cli_cost_usd": 0.0539,
+  "calls": 25,
+  "cli_cost_usd": 0.1998,
   "errors": [],
-  "est_cost_usd": 0.0418,
-  "input_tokens": 161730,
+  "est_cost_usd": 0.1539,
+  "input_tokens": 643633,
   "mode": "subscription",
-  "output_tokens": 51313,
+  "output_tokens": 179007,
   "searches": 0
  },
  "counts": {
   "baseline": 0,
-  "candidates": 52,
-  "changed": 9,
-  "changed_applied": 9,
-  "fetched": 46,
-  "filtered": 7,
-  "new": 2,
-  "over_limit": 0,
-  "read_failed": 7,
-  "rechecked": 60,
-  "same": 0,
-  "sent": 47,
-  "skipped": 36,
-  "updated": 9
+  "candidates": 344,
+  "changed": 0,
+  "fetched": 159,
+  "filtered": 8,
+  "new": 29,
+  "over_limit": 185,
+  "read_failed": 1,
+  "rechecked": 0,
+  "same": 9,
+  "sent": 150,
+  "skipped": 112,
+  "updated": 0
  },
  "discovery": [],
- "read_errors": [
-  "K-Startup 사업공고: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.bizinfo.go.k → HTTP 404: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.bizinfo.go.kr/magicsso/requestCo",
-  "K-Startup 사업공고: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/m → HTTP 404: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConne",
-  "K-Startup 사업공고: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smtech.go.kr → HTTP 404: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smtech.go.kr/front/magicsso/requ",
-  "K-Startup 사업공고: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/s → HTTP 404: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/sanhakin/magicsso/req",
-  "K-Startup 사업공고: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.kosmes.or.kr → HTTP 404: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.kosmes.or.kr/magicsso/requestCon",
-  "K-Startup 사업공고: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/b → HTTP 404: https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/binet/magicsso/reques"
- ],
- "rendered_pages": 10,
- "runAt": "2026-11-20 13:31",
+ "rendered_pages": 19,
+ "runAt": "2026-12-22 15:53",
  "sources": [
   {
    "board": "art",
    "id": "contestkorea-design",
-   "links": 55,
+   "links": 48,
    "name": "콘테스트코리아 미술·디자인",
-   "new": 10,
+   "new": 47,
    "sample": [
-    "[발표 11/27일로 연기] 문화·관광·콘텐츠 분야 대국민... | https://contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202607090072",
-    "미술•디자인•웹툰 제1회 중앙일보 어린이 미술대회 | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202610010030",
-    "미술•디자인•웹툰 제30회 보령머드축제 공식 포스터 디자인 공모전 | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611190036",
-    "미술•디자인•웹툰 2027 상반기 참여자 공모 - 달달 갤러리 | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611120016"
+    "미술•디자인•웹툰 종로구의회 홍보용 캐릭터 공모전 | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035",
+    "미술•디자인•웹툰 메타비치 해변 초대전 | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160004",
+    "미술•디자인•웹툰 2027 DOAM OPEN CALL: 도암갤러리 기획  | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160003",
+    "미술•디자인•웹툰 세계 어린이 미술&디자인 대회 | https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612150037"
    ],
    "status": "ok",
    "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030610001"
@@ -57,12 +48,12 @@
    "id": "wevity-design",
    "links": 15,
    "name": "위비티 디자인·캐릭터",
-   "new": 2,
+   "new": 11,
    "sample": [
-    "SPECIAL 제5회 한국여성작가 회화공모전 & K-WOMEN IN PA | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=111880",
-    "SPECIAL 제14회 한옥디자인 국제 공모전 디자인/캐릭터/웹툰, 건축 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=109966",
-    "SPECIAL 제1회 중앙일보 어린이 미술대회 디자인/캐릭터/웹툰, 예체 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=111838",
-    "제30회 보령머드축제 공식 포스터 디자인 공모전 신규 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112467"
+    "SPECIAL 폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 디자인/캐릭터/웹툰 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112262",
+    "SPECIAL 2026 미미홈 꾸미기 콘테스트 (미미홈꾸) 디자인/캐릭터 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112034",
+    "[모나리자] PASEO 브랜드 패키지 디자인 공모전 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112981",
+    "제2회 화이트샌즈 우양산 패턴 디자인 공모전 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112959"
    ],
    "status": "ok",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19"
@@ -72,12 +63,12 @@
    "id": "wevity-art",
    "links": 15,
    "name": "위비티 예체능·미술",
-   "new": 1,
+   "new": 9,
    "sample": [
-    "SPECIAL VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
     "SPECIAL 7th Da-Ho Award Asian Internatio | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
-    "SPECIAL [제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상  | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112073",
-    "2026년 서울교육 AI 활용 공모전 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438"
+    "SPECIAL 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI  | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
+    "SPECIAL 한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전 광 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
+    "SPECIAL 창업천재를 찾습니다. 3억원의 주인공이 되세요 기획/아이디 | https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588"
    ],
    "status": "ok",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20"
@@ -87,12 +78,12 @@
    "id": "artculture-contest",
    "links": 100,
    "name": "아트앤컬처 공모란",
-   "new": 5,
+   "new": 76,
    "sample": [
-    "<제6회 내마음의 식스센스?! -진짜 내 마음을 찾아라> | https://www.art-culture.co.kr/magazine_contest/2272",
-    "듀라텍스 몽그리귀마개 AI 사진, 영상 공모전 | https://www.art-culture.co.kr/magazine_contest/2271",
-    "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전 | https://www.art-culture.co.kr/magazine_contest/2270",
-    "한국연구재단 창립 50주년 기념 엠블럼 디자인 공모전 | https://www.art-culture.co.kr/magazine_contest/2269"
+    "2027년 상반기 입주 크리에이터 모집 <송곡 은행나무 창작마루> | https://www.art-culture.co.kr/magazine_contest/2348",
+    "2027년 경기창작캠퍼스 정규 레지던시 입주예술인 모집 공고 | https://www.art-culture.co.kr/magazine_contest/2347",
+    "파워그래핀동전패치 단상자 디자인 공모전 | https://www.art-culture.co.kr/magazine_contest/2346",
+    "제1회 포천백운계곡 동장군축제 전국어린이 그림대회 공모전 | https://www.art-culture.co.kr/magazine_contest/2345"
    ],
    "status": "ok",
    "url": "https://www.art-culture.co.kr/magazine_contest"
@@ -147,12 +138,12 @@
    "id": "arko-notice",
    "links": 10,
    "name": "한국문화예술위원회 공지",
-   "new": 0,
+   "new": 10,
    "sample": [
-    "2027년 문학상주작가 지원사업 공모(기간연장) 작가가 도서관·문학관·서 | https://artnuri.or.kr/crawler/info/view.do?key=2301170002&encData=sUiBAI0l4sHqoD%2B2npmyD8qZOYWnYrXftdFn8BzdNvQPBZm1EJpnMlsBwvsh76BM",
-    "2027년 국제협업지원 및 인바운드레지던시지원 2차 심의 일정 사전 안내 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811385",
-    "2027년 문예진흥기금 지원사업 공모 접수 결과 및 향후 일정 안내 01 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811377",
-    "2026년 대한민국 예술과 기업 동반성장 대상 적격성 심사 결과발표 20 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811354"
+    "2027년 공연예술창작주체 사업 연극 분야 2차 인터뷰 심의 대상자 발표 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811565",
+    "2027년 어린이청소년을위한공연예술지원사업 2차 인터뷰 심의 대상자 발표 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811530",
+    "2027년 공연예술청년예술가지원 사업 연극·뮤지컬 분야 2차 인터뷰 심의 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811529",
+    "2027년 공연예술창작산실(올해의신작) 사업 연극 분야 2차 인터뷰 심의 | https://www.arko.or.kr/board/view/4013?bid=463&page=&cid=1811509"
    ],
    "status": "ok",
    "url": "https://www.arko.or.kr/board/list/4013?bid=463"
@@ -170,9 +161,9 @@
   {
    "board": "art",
    "id": "mcst-culture-support",
-   "links": 69,
+   "links": 72,
    "name": "문화체육관광부 문화예술 지원사업",
-   "new": 0,
+   "new": 1,
    "sample": [
     "English (영어) | https://www.mcst.go.kr/english/index.jsp",
     "中文 (중국어) | https://www.mcst.go.kr/chinese/index.jsp",
@@ -187,12 +178,12 @@
    "id": "kidp-notice",
    "links": 10,
    "name": "한국디자인진흥원 공지",
-   "new": 1,
+   "new": 10,
    "sample": [
-    "조심하라는 말대신 안전한 일터를...국회 산업안전 패러다임 전환 세미나  | https://kidp.or.kr/?menuno=1202&bbsno=19341&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
-    "디자인 커리어 어떻게 시작할까 국내외 현직 디자이너가 답한다 | https://kidp.or.kr/?menuno=1202&bbsno=19340&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
-    "2026 안전서비스디자인 사업 추진 내용 자료 - 한국디자인진흥원, 한국 | https://kidp.or.kr/?menuno=1202&bbsno=19336&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
-    "한국디자인진흥원, 디자인·기술 협업 49개 컨소시엄 성과 공개 | https://kidp.or.kr/?menuno=1202&bbsno=19335&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D"
+    "산업단지를 바꾸는 아이디어, 정책을 바꾸는 방법 - 인천 청년디자인리빙랩 | https://kidp.or.kr/?menuno=1202&bbsno=19422&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
+    "2026 인천 남동국가산업단지 청년디자인리빙랩 해커톤 운영 자료 - 팀별 | https://kidp.or.kr/?menuno=1202&bbsno=19421&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
+    "산업단지 수요자 아이디어 모음 - 원주 청년디자인리빙랩 해커톤. 2026 | https://kidp.or.kr/?menuno=1202&bbsno=19420&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
+    "원주 청년디자인리빙랩 해커톤 만족도 조사 결과 | https://kidp.or.kr/?menuno=1202&bbsno=19419&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D"
    ],
    "status": "ok",
    "url": "https://kidp.or.kr/?menuno=1202"
@@ -202,12 +193,12 @@
    "id": "scas",
    "links": 12,
    "name": "서울문화재단 지원사업 (SCAS)",
-   "new": 0,
+   "new": 1,
    "sample": [
     "<제5회 서울예술상> 스팍 포커스상 후보작 공모 대상 예술인 또는 예술단 | https://www.scas.kr/biz/detail/498?page=1",
-    "2027년 서울장애예술창작센터 17기 입주작가 정기공모(수정) 대상 시각 | https://www.scas.kr/biz/detail/528?page=1",
-    "2027 신당창작아케이드 18기 입주작가 정기공모(연장) 대상 공예 디자 | https://www.scas.kr/biz/detail/521?page=1",
-    "2027 신당창작아케이드 18기 입주작가 정기공모(신규) 대상 공예 디자 | https://www.scas.kr/biz/detail/522?page=1"
+    "예술창작지원-A트랙 대상 예술가 또는 예술단체 마감 지원금 ,시각 ,연극 | https://www.scas.kr/biz/detail/495?page=1",
+    "예술창작지원-B트랙 대상 예술가 또는 예술단체 마감 지원금 ,시각 ,연극 | https://www.scas.kr/biz/detail/496?page=1",
+    "예술창작지원-C트랙 대상 예술가 또는 예술단체 마감 지원금 ,시각 ,연극 | https://www.scas.kr/biz/detail/497?page=1"
    ],
    "status": "ok",
    "url": "https://www.scas.kr/biz/list"
@@ -217,12 +208,12 @@
    "id": "aac-open-calls",
    "links": 104,
    "name": "Alliance of Artists Communities 오픈콜 (해외 레지던시)",
-   "new": 0,
+   "new": 50,
    "sample": [
-    "Arte Studio Ginestrelle: Creative & writ | https://artistcommunities.org/directory/open-calls/arte-studio-ginestrelle-creative-writing-retreats-assisi",
-    "Summer 2027 Byrdcliffe Communal Residenc | https://artistcommunities.org/directory/open-calls/summer-2027-byrdcliffe-communal-residency",
-    "End of Year! Your Time at Dorland Mounta | https://artistcommunities.org/directory/open-calls/end-year-your-time-dorland-mountain-arts",
-    "AMAZON FOREST - AUGUST 2027 | https://artistcommunities.org/directory/open-calls/amazon-forest-august-2027"
+    "WRITING SESSIONS & WORKSHOP 2027 - Ilhab | https://artistcommunities.org/directory/open-calls/writing-sessions-workshop-2027-ilhabela-island-brazil",
+    "Ocean, International Virtual Art Residen | https://artistcommunities.org/directory/open-calls/ocean-international-virtual-art-residency-and-exhibition-program-viii-edition",
+    "AMAZON FOREST - AUGUST 2027 | https://artistcommunities.org/directory/open-calls/amazon-forest-august-2027-0",
+    "PATAGONIA ARGENTINA 2027 | https://artistcommunities.org/directory/open-calls/patagonia-argentina-2027-1"
    ],
    "status": "ok",
    "url": "https://artistcommunities.org/directory/open-calls"
@@ -242,12 +233,12 @@
    "id": "kcdf-notice",
    "links": 10,
    "name": "공예디자인문화진흥원 사업공모",
-   "new": 0,
+   "new": 2,
    "sample": [
+    "2027 공예청년 인턴십 지원사업 참여기관 모집공고 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9286&brdCodeValue=",
+    "2026 공공디자인 종합 라운드 참여자 모집 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9266&brdCodeValue=",
     "2027년 KCDF갤러리 정기대관 모집안내 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9252&brdCodeValue=",
-    "2027 KCDF 공예·디자인 공모전시 모집 공고 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9218&brdCodeValue=",
-    "[AI 오프라인 실습 교육] 2026 공예 온라인 유통 및 AI활용 역량 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9213&brdCodeValue=",
-    "2026 한복마름방 한복 소재의 문양 특강(일일특강) 수강생 모집 공고 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9178&brdCodeValue="
+    "[접수마감] 2027 KCDF 공예·디자인 공모전시 모집 공고 | https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9218&brdCodeValue="
    ],
    "status": "ok",
    "url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284"
@@ -255,9 +246,9 @@
   {
    "board": "art",
    "id": "kstartup-ongoing",
-   "links": 58,
+   "links": 60,
    "name": "K-Startup 사업공고",
-   "new": 6,
+   "new": 27,
    "sample": [
     "사업신청관리 | https://www.k-startup.go.kr/passni/kstartup/tokenInfoRelay.jsp?flag=biz",
     "자주하는 질문 | https://www.k-startup.go.kr/web/contents/webFAQ.do",
@@ -280,7 +271,7 @@
   {
    "board": "art",
    "id": "sba-notice",
-   "links": 61,
+   "links": 62,
    "name": "서울경제진흥원 사업공고",
    "new": 0,
    "sample": [
@@ -307,12 +298,12 @@
    "id": "gdfac-notice",
    "links": 10,
    "name": "강동문화재단 공지",
-   "new": 1,
+   "new": 4,
    "sample": [
-    "2026. 강동아트센터 고객자문 회의 참가자 모집 | https://www.gdfac.or.kr/community/ko/notice/102656?q=null",
-    "강동문화재단 12월 전시 안내원 모집 공고 | https://www.gdfac.or.kr/community/ko/notice/102655?q=null",
-    "[아트센터 소식] <최태지의 발레 오픈 리허설 Ⅱ - 프레임을 벗어난 춤 | https://www.gdfac.or.kr/community/ko/notice/102637?q=null",
-    "클래식 토크 콘서트 <두 남자 이야기> 프로그램북 | https://www.gdfac.or.kr/community/ko/notice/102400?q=null"
+    "[아트센터 소식] 이자람 판소리 갈라시리즈 <바탕> 프로그램북 | https://www.gdfac.or.kr/community/ko/notice/102817?q=null",
+    "[아트센터 소식] 마티네 콘서트Ⅴ: 윈터 마티네(WInter Matine | https://www.gdfac.or.kr/community/ko/notice/102811?q=null",
+    "[아트센터 소식] 리트플레이 <겨울나그네> 프로그램북 | https://www.gdfac.or.kr/community/ko/notice/102725?q=null",
+    "[아트센터 소식] <최태지의 발레 오픈 리허설 Ⅱ - 프레임을 벗어난 춤 | https://www.gdfac.or.kr/community/ko/notice/102637?q=null"
    ],
    "status": "ok",
    "url": "https://www.gdfac.or.kr/community/ko/notice"
@@ -322,7 +313,7 @@
    "id": "touraz-announce",
    "links": 65,
    "name": "투어라즈 공고·공모",
-   "new": 11,
+   "new": 12,
    "sample": [
     "투어라즈 소개 | https://touraz.kr/aboutTouraz",
     "홍보·마케팅 | https://touraz.kr/publicRelationsSupport",
@@ -335,7 +326,7 @@
   {
    "board": "art",
    "id": "designboom-competitions",
-   "links": 18,
+   "links": 15,
    "name": "designboom competitions",
    "new": 0,
    "sample": [
@@ -449,10 +440,10 @@
    "name": "지역문화진흥원",
    "new": 0,
    "sample": [
+    "2026 누리집 및 뉴스레터 이용자 만족도 조사 당첨자 발표 | https://www.rcs.or.kr/home/kor/board.do?menuCode=2&act=detail&idx=23273",
     "2026년도 문화체육관광부 주관 기타공공기관 및 단체 고객만족도 조사 관 | https://www.rcs.or.kr/home/kor/board.do?menuCode=2&act=detail&idx=23167",
     "2026 전국문화도시 박람회 안내 | https://www.rcs.or.kr/home/kor/board.do?menuCode=2&act=detail&idx=23103",
-    "<청춘마이크 시너지> 권역별 심사 및 발대식 일정 | https://www.rcs.or.kr/home/kor/board.do?menuCode=2&act=detail&idx=22975",
-    "[공고] 2026 여가친화인증 기업·기관 공모 | https://www.rcs.or.kr/home/kor/board.do?menuCode=2&act=detail&idx=22889"
+    "<청춘마이크 시너지> 권역별 심사 및 발대식 일정 | https://www.rcs.or.kr/home/kor/board.do?menuCode=2&act=detail&idx=22975"
    ],
    "status": "ok",
    "url": "https://www.rcs.or.kr/home/kor/notice.do?menuCode=1"
@@ -496,12 +487,12 @@
    "kind": "org",
    "links": 10,
    "name": "강북문화재단",
-   "new": 0,
+   "new": 1,
    "sample": [
-    "[공지사항] [참여희망업체 견적서 제출] 강북문화재단 공연장 무대 소모품 | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1963&searchValue=&searchType=&page=1",
-    "(재)강북문화재단 2026년 제4차 정규직 및 기간제근로자 공개채용 면접 | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1962&searchValue=&searchType=&page=1",
-    "[재공지][참여희망업체 견적서 제출] 강북문화재단 자전거주차장 소공연장  | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1961&searchValue=&searchType=&page=1",
-    "2027년 강북문화예술회관 상반기 정기대관 공고(~11/16 18:00까 | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1957&searchValue=&searchType=&page=1"
+    "강북구립시니어합창단 지휘자 모집 공고 (~27.1.7. 16:00까지) | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1976&searchValue=&searchType=&page=1",
+    "강북구립 여성합창단, 제28회 대전전국합창경연대회 대상 수상 | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1973&searchValue=&searchType=&page=1",
+    "2026년 강북문화재단 고객만족도조사 안내(~12/9) | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1972&searchValue=&searchType=&page=1",
+    "[재공지][참여희망업체 견적서 제출] 강북문화재단 자전거주차장 소공연장  | https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1961&searchValue=&searchType=&page=1"
    ],
    "status": "ok",
    "url": "https://www.gbcf.or.kr/load.asp?subPage=510"
@@ -627,7 +618,7 @@
    "kind": "org",
    "links": 48,
    "name": "제천문화재단",
-   "new": 1,
+   "new": 8,
    "sample": [
     "조직 및 업무 안내 | https://www.jccf.or.kr/bbs/board.php?bo_table=w1_c&wr_id=4",
     "문화예술진흥사업 | https://www.jccf.or.kr/bbs/board.php?bo_table=w2_c&wr_id=1",
@@ -669,12 +660,12 @@
    "kind": "org",
    "links": 25,
    "name": "경남문화예술진흥원",
-   "new": 1,
+   "new": 2,
    "sample": [
     "경남문화예술진흥원 후원 명칭사용 신청안내 | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_1&wr_id=1771",
     "◆행사안내·수강생모집·심사참관 공지를 위한 게시판입니다◆ | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_1&wr_id=1322",
     "◆지원사업과 관련된 공모, 결과, 변경 등은 '사업공고·입찰' 게시판을  | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_1&wr_id=1321",
-    "2026 경남콘텐츠코리아랩 콘텐츠 창작스쿨 프로그램 별별창작소 – 생성형 | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_1&wr_id=1878",
+    "2026 문화누리카드 12월 이벤트 결과 공고 | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_1&wr_id=1883",
     "경남문화예술진흥원, 2027년도 상반기 동남아트센터 정기대관 공모 | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_2&wr_id=1256",
     "경남 문화예술교육사, 전국 공모 전 휩쓸었다… 대상 포함 4명 수상 | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_2&wr_id=1232",
     "경남 게임기업, 국내 대표 인디게임 공모 전 2년연속 수상 | https://www.gcaf.or.kr/bbs/board.php?bo_table=sub3_2&wr_id=1222",
@@ -689,16 +680,16 @@
    "kind": "org",
    "links": 30,
    "name": "청주시문화산업진흥재단",
-   "new": 0,
+   "new": 2,
    "sample": [
     "2026 충북 게임 비즈니스데이 참여기업 모집 공고 | https://www.cjculture.org/sub.php?code=33&mode=view&no=467&category=&page=1&search=&keyword=",
     "2026 인디 플레이테스트 지원 2차 참여기업 모집 공고 | https://www.cjculture.org/sub.php?code=33&mode=view&no=466&category=&page=1&search=&keyword=",
     "2026 교육발전특구 [찾아가는 게임학교] 참여학교 모집 공고 | https://www.cjculture.org/sub.php?code=33&mode=view&no=465&category=&page=1&search=&keyword=",
     "2026 원도심 활성화 시민 공모사업 [3차] 공모 안내 | https://www.cjculture.org/sub.php?code=33&mode=view&no=464&category=&page=1&search=&keyword=",
-    "[하남문화재단] 재단법인하남문화재단 2026년 제6회 직원채용(육아휴직대 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1930&category=&page=1&search=&keyword=",
-    "[제천시] 제천예술의전당 대공연장 2027년 상반기 수시대관 및 하반기  | https://www.cjculture.org/sub.php?code=32&mode=view&no=1929&category=&page=1&search=&keyword=",
-    "[공고번호-2026-0782호] 2027년 아르코공연연습센터@청주 상반기 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1928&category=&page=1&search=&keyword=",
-    "[청주시] 「한파 영향예보 직접 전달 서비스」 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1927&category=&page=1&search=&keyword="
+    "[공고번호-2026-0818호] 청주시한국공예관 뮤지엄숍 2027년 신규 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1934&category=&page=1&search=&keyword=",
+    "[금정문화재단] 2026년 제3차 금정문화재단 직원채용 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1933&category=&page=1&search=&keyword=",
+    "[괴산문화원] 꿈의 극단 괴산 교육인력(주강사) 공개 모집 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1932&category=&page=1&search=&keyword=",
+    "[산청축제관광재단] (재)산청축제관광재단 팀원 공개채용 | https://www.cjculture.org/sub.php?code=32&mode=view&no=1931&category=&page=1&search=&keyword="
    ],
    "status": "ok",
    "url": "https://www.cjculture.org/sub.php?code=33"
@@ -709,12 +700,12 @@
    "kind": "org",
    "links": 15,
    "name": "강릉문화재단",
-   "new": 1,
+   "new": 9,
    "sample": [
-    "2026 강릉 로컬 푸드 팝업스토어 개최 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=498",
-    "[모집] 2026 강릉 로컬 푸드 팝업스토어 셀러 모집 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=497",
-    "[공고] 제17회 강릉청소년예술상 수상자 결과 발표 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=495",
-    "[공고] 제17회 박준용 청년예술문화상 수상자 결과 발표 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=494"
+    "[홍보] 호감마켓 — 강릉 공방 12곳 핸드메이드 프리마켓 & 크리스마스 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=10530",
+    "[홍보] 시나미 네트워크 파티 「이어갈감」 참가자 모집 — 2026을 보 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=532",
+    "[홍보] 책방 이야기, 들으러 갈감? 강릉 독립서점 11곳이 모인 '책인 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=531",
+    "[홍보] 강릉 단오 이야기, 자리가 꽉 찼감! 강릉인문 콘서트 「강릉 단 | https://www.gncaf.or.kr/ko/community/notice?a=view&id=530"
    ],
    "status": "ok",
    "url": "https://www.gncaf.or.kr/ko/community/notice"
@@ -734,14 +725,14 @@
    "board": "art",
    "id": "org-nowonarts",
    "kind": "org",
-   "links": 22,
+   "links": 25,
    "name": "노원문화재단",
-   "new": 0,
+   "new": 2,
    "sample": [
-    "2026 노원구립여성합창단 신규단원 모집 공고 | https://www.nowonarts.kr/channels/notice/posts/6522",
-    "2026년 지역문화행사 지원(전시분야) 사업 운영단체 공모 | https://www.nowonarts.kr/channels/notice/posts/6469",
-    "공공기관 사칭 범죄 주의 (노원문화재단 직원 사칭 등) | https://www.nowonarts.kr/channels/notice/posts/6332",
-    "노원문화지도 등록 안내 (예술인·단체, 노원행사, 노원문화공간) | https://www.nowonarts.kr/channels/notice/posts/5109",
+    "2026년 고객만족도 조사 안내(~ 12/31) | https://www.nowonarts.kr/channels/notice/posts/6538",
+    "2027년 노원문화재단 문화시설 상반기 정기대관 공고 | https://www.nowonarts.kr/channels/notice/posts/6537",
+    "2026 노원구립청소년합창단 신규단원 모집 (~12.16 18:00) | https://www.nowonarts.kr/channels/notice/posts/6529",
+    "2027 상반기 노원문화재단 공연장 [노원문화예술회관/노원어린이극장] 정 | https://www.nowonarts.kr/channels/notice/posts/6526",
     "2025년 노원문화재단 기부금 모금 및 활용실적 | https://www.nowonarts.kr/channels/donation/posts/6358",
     "2024년 노원문화재단 기부금 모금 및 활용실적 | https://www.nowonarts.kr/channels/donation/posts/3899",
     "2023년 노원문화재단 기부금 모금 및 활용실적 | https://www.nowonarts.kr/channels/donation/posts/3898",
@@ -785,19 +776,14 @@
   },
   {
    "board": "art",
+   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
    "id": "org-idfac",
    "kind": "org",
-   "links": 15,
+   "links": 0,
    "name": "동작문화재단",
    "new": 0,
-   "sample": [
-    "동작문화재단 홈페이지 점검(2026.11.02. 09~12시) | https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=483",
-    "사육신역사관 11월 <사육신시네마> 상영작 안내 | https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=487",
-    "2026 동작 빵도동 축제 문화누리카드 사용 가능 매장 안내 | https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=486",
-    "11/7(토), 단 4시간만 열리는 사당의 지하낙원으로 초대합니다! | https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=485"
-   ],
-   "status": "ok",
-   "url": "https://www.idfac.or.kr/bbs/board.php?bo_table=notice"
+   "status": "empty",
+   "url": "https://www.idfac.or.kr"
   },
   {
    "board": "art",
@@ -807,14 +793,14 @@
    "name": "수원문화재단",
    "new": 0,
    "sample": [
-    "2027학년도 대학수학능력시험에 따른 관... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115083",
-    "<정조K스테이지 - 음악회: 첫소리>... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115067",
-    "네트워크 작업으로 인한 재단 누리집 서... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=114006",
-    "화성행궁 야간개장 특별공연 “위대한 태... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=113956",
-    "2027학년도 대학수학능력시험에 따른 관... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115083",
-    "<정조K스테이지 - 음악회: 첫소리>... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115067",
-    "네트워크 작업으로 인한 재단 누리집 서... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=114006",
-    "화성행궁 야간개장 특별공연 “위대한 태... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=113956"
+    "정조테마공연장 출입 제한 안내 | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115190",
+    "관광안내소 단축운영(12/22 09:00~17:00... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115182",
+    "[안내] 수원문화재단 누리집 개편에 따... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115174",
+    "<정조K스테이지 - 놀이터: 겨울편>... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115119",
+    "정조테마공연장 출입 제한 안내 | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115190",
+    "관광안내소 단축운영(12/22 09:00~17:00... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115182",
+    "[안내] 수원문화재단 누리집 개편에 따... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115174",
+    "<정조K스테이지 - 놀이터: 겨울편>... | https://www.swcf.or.kr/?p=113&page=1&viewMode=view&idx=115119"
    ],
    "status": "ok",
    "url": "https://www.swcf.or.kr/?p=113"
@@ -825,12 +811,12 @@
    "kind": "org",
    "links": 10,
    "name": "전주문화재단",
-   "new": 1,
+   "new": 4,
    "sample": [
-    "[행사] 2026 흑석골 닥무지 큰잔치 개최 - 11월 28일(토) 10 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22907",
-    "[공고] 2027년 전주한벽문화관 공연장 상반기 정기대관 모집공고 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22904",
-    "[공고] 2027 한벽전시실 상반기 정기대관 모집 공고 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22903",
-    "[공고]2026년 전주공연예술연습공간 제3차 정기대관 공모 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22860"
+    "[공고] 2027년 상반기 한국전통문화전당 공연장 정기대관 공고 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22913",
+    "[공고]2026년 전주공연예술연습공간 제3차 정기대관 공모 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22860",
+    "[공고] 2026 전북 청년 K-컬처 프로젝트 참여자 선정 최종 합격자  | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22853",
+    "재단법인전주문화재단 임직원 사칭 범죄 증가에 따른 피해 예방 안내 | https://www.jjcf.or.kr/main/inner.php?sMenu=F1100&mode=view&no=22832"
    ],
    "status": "ok",
    "url": "https://www.jjcf.or.kr/main/inner.php?sMenu=F1100"
@@ -850,18 +836,18 @@
    "board": "art",
    "id": "org-ggcf",
    "kind": "org",
-   "links": 25,
+   "links": 20,
    "name": "경기문화재단",
-   "new": 0,
+   "new": 9,
    "sample": [
     "문화이음 통합 회원 이용약관 동의서 2026.11.16 | https://www.ggcf.kr/boards/donateNotice/articles/21706",
     "정기기부 재출금 일정 변경 안내 2026.07.31 | https://www.ggcf.kr/boards/donateNotice/articles/21497",
     "[초청장] 2025 경기문화재단 문화이음x백남준 서거 20주기 연계 행사 | https://www.ggcf.kr/boards/donateNotice/articles/21373",
     "문화이음 2025 사회공헌활동 🌍문화로 탄소중립🌍 2026.01.20 | https://www.ggcf.kr/boards/donateNotice/articles/21372",
-    "공지사항 진행 2026년 경기문화재단 온라인서비스 고객만족도조사 당첨자  | https://www.ggcf.kr/boards/bulletinBoards/articles/21702",
-    "공지사항 진행 <경기도 노동권익센터 마을노무사 지원사업> 안내 2026. | https://www.ggcf.kr/boards/bulletinBoards/articles/21450",
-    "공지사항 AI로 더 안전하게, ‘경기 안심 부동산’ 10월 12일 시범운 | https://www.ggcf.kr/boards/bulletinBoards/articles/21605",
-    "공지사항 경기공유서비스에서 공공캠핑장 지금 바로 확인하세요 2026.10 | https://www.ggcf.kr/boards/bulletinBoards/articles/21597"
+    "생활문화 진행 2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 선 | https://ggcf.kr/boards/businessNotices/articles/21808",
+    "창작지원 진행 2027년 경기창작캠퍼스 정규 레지던시 입주예술인 모집 공 | https://ggcf.kr/boards/businessNotices/articles/21781",
+    "창작지원 진행 2026 제3회 경기 대학생 뮤지컬 페스티벌(GUMF) 본 | https://ggcf.kr/boards/businessNotices/articles/21728",
+    "생활문화 진행 2026 경기상상캠퍼스 신규 입주단체 모집 최종 선정 알림 | https://ggcf.kr/boards/businessNotices/articles/21406"
    ],
    "status": "ok",
    "url": "https://www.ggcf.kr/boards/donateNotice"
@@ -936,21 +922,21 @@
    "board": "art",
    "id": "org-cwcf",
    "kind": "org",
-   "links": 52,
+   "links": 60,
    "name": "창원문화재단",
-   "new": 0,
+   "new": 15,
    "sample": [
-    "2027년 창원문화재단 업무직(기간제근로자) 채용공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24021&bidx=2124",
-    "진해아트홀 전시실 CCTV 추가 설치 행정예고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24017&bidx=2123",
-    "「3·15아트홀 문화예술시설」 2027년 상반기 정기대관 및 2026년  | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=23922&bidx=2117",
-    "2026 창원문화재단 미술은행 소장작품 심사위원 모집 공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=23912&bidx=2115",
-    "2027년 창원문화재단 업무직(기간제근로자) 채용공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24021&bidx=2124",
-    "진해아트홀 전시실 CCTV 추가 설치 행정예고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24017&bidx=2123",
-    "「3·15아트홀 문화예술시설」 2027년 상반기 정기대관 및 2026년  | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=23922&bidx=2117",
-    "2026 창원문화재단 미술은행 소장작품 심사위원 모집 공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=23912&bidx=2115"
+    "2027년 성산아트홀 기획전시 전시진행요원 채용 최종합격자 공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24198&bidx=2145",
+    "2027년 창원문화재단 업무직(기간제근로자) 최종 합격자 공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24194&bidx=2143",
+    "「진해아트홀 문화예술시설」 2027년 상반기 1차 수시대관 심의 결과 공 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24168&bidx=2140",
+    "「3·15아트홀 문화예술시설」 2027년 상반기 1차 수시대관 심의 결과 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24156&bidx=2137",
+    "2027년 성산아트홀 기획전시 전시진행요원 채용 최종합격자 공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24198&bidx=2145",
+    "2027년 창원문화재단 업무직(기간제근로자) 최종 합격자 공고 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24194&bidx=2143",
+    "「진해아트홀 문화예술시설」 2027년 상반기 1차 수시대관 심의 결과 공 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24168&bidx=2140",
+    "「3·15아트홀 문화예술시설」 2027년 상반기 1차 수시대관 심의 결과 | https://www.cwcf.or.kr/commu/notice_view.asp?skey=&sword=&BCATE=BD00001&BSUBCATE=&place_idx=&page=1&idx=24156&bidx=2137"
    ],
    "status": "ok",
-   "url": "https://www.cwcf.or.kr/commu/notice_list.asp?BCATE=BD00001&BSUBCATE=%B0%F8%C1%F6%BB%E7%C7%D7&place_idx="
+   "url": "https://www.cwcf.or.kr/commu/notice_list.asp"
   },
   {
    "board": "art",
@@ -976,19 +962,14 @@
   },
   {
    "board": "art",
+   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
    "id": "org-gacf",
    "kind": "org",
-   "links": 9,
+   "links": 0,
    "name": "경북문화재단",
    "new": 0,
-   "sample": [
-    "마감 2026년 경북예술로 참여예술인 모집 2026-05-04 ~ 202 | https://www.gacf.kr/home/sub2/sub4_2.asp?seq=27",
-    "마감 2026년 경북예술로 리더예술인 모집 2026-04-13 ~ 202 | https://www.gacf.kr/home/sub2/sub4_2.asp?seq=26",
-    "마감 2026년 K-Art 청년 창작자 지원사업 2026-03-04 ~  | https://www.gacf.kr/home/sub2/sub4_2.asp?seq=25",
-    "마감 2026년 경북예술로 기업·기관 모집 2026-03-03 ~ 202 | https://www.gacf.kr/home/sub2/sub4_2.asp?seq=24"
-   ],
-   "status": "ok",
-   "url": "https://www.gacf.kr/home/sub2/sub4.asp"
+   "status": "empty",
+   "url": "https://www.gacf.kr"
   },
   {
    "board": "art",
@@ -1071,18 +1052,18 @@
    "board": "art",
    "id": "org-gangnam",
    "kind": "org",
-   "links": 25,
+   "links": 24,
    "name": "강남문화재단",
-   "new": 0,
+   "new": 2,
    "sample": [
     "2026 「스쿨 클래식 페스티벌」 청소년 협연자 공모 | https://www.gangnam.go.kr/office/gfac/board/gfac_notice/659/view.do?mid=gfac_notice01",
     "2027년 상반기 공연장·전시실 정기대관 공고 | https://www.gangnam.go.kr/office/gfac/board/gfac_notice/640/view.do?mid=gfac_notice01",
-    "2026년 강남합창단 찾아가는 공연 [뮤직 팝업] 신청 안내 | https://www.gangnam.go.kr/office/gfac/board/gfac_notice/624/view.do?mid=gfac_notice01",
     "2026년 목요예술무대 공모 선정결과 안내 | https://www.gangnam.go.kr/office/gfac/board/gfac_notice/618/view.do?mid=gfac_notice01",
-    "2026년 12월 강남문화재단 일원1동복합문화센터 지도강사 채용 공고 | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2119/view.do?mid=gfac_chargeTeacher",
-    "2026년 12월 강남문화재단 개포3동복합문화센터 지도강사 채용 공고 | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2118/view.do?mid=gfac_chargeTeacher",
-    "2026년 12월 강남문화재단 동복합문화센터 지도강사 채용 공고(C권역) | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2117/view.do?mid=gfac_chargeTeacher",
-    "2026년 12월 강남문화재단 동복합문화센터 지도강사 채용 공고(B권역) | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2116/view.do?mid=gfac_chargeTeacher"
+    "2026년 키즈예술공연 공모 선정결과 안내 | https://www.gangnam.go.kr/office/gfac/board/gfac_notice/615/view.do?mid=gfac_notice01",
+    "2026년 12월 ABC권역, 개포3동 지도강사 공개채용 최종합격자 발표 | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2123/view.do?mid=gfac_chargeTeacher",
+    "2026년 12월 일원1동복합문화센터 지도강사 공개채용 최종합격자 발표 | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2122/view.do?mid=gfac_chargeTeacher",
+    "2026년 12월 일원1동복합문화센터지도강사 공개채용 서류전형 합격자 및 | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2121/view.do?mid=gfac_chargeTeacher",
+    "2026년 12월 A, B, C권역 및 개포3동복합문화센터 지도강사 공개 | https://www.gangnam.go.kr/office/gfac/board/gfac_chargeteacher/2120/view.do?mid=gfac_chargeTeacher"
    ],
    "status": "ok",
    "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_notice/list.do?mid=gfac_notice01"
@@ -1111,13 +1092,13 @@
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='www.sokchocf.or.kr', port=443): Max retries exceeded with url: /sokchocf (Caused by NewConnectionError(\"HTTPSConnection(host='www.sokchocf.or.kr', port=443): Failed to establ",
+   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
    "id": "org-sokchocf",
    "kind": "org",
    "links": 0,
    "name": "속초문화관광재단",
    "new": 0,
-   "status": "error",
+   "status": "empty",
    "url": "https://www.sokchocf.or.kr/sokchocf"
   },
   {
@@ -1137,12 +1118,12 @@
    "kind": "org",
    "links": 20,
    "name": "원주문화재단",
-   "new": 0,
+   "new": 4,
    "sample": [
-    "2027년 원주시 문화시설 정기대관 문화예술단체, 일반(시민)단체 공고 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19679&mode=detail&page=1",
-    "[공고] 2026 치악예술관 무대디머 제안서평가 모집공고 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19678&mode=detail&page=1",
-    "2026 원주 생활문화축제 [우리들 놀:터] 경연 참가단체 모집 공고 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19667&mode=detail&page=1",
-    "2026 문화가 있는 산업단지 [K-매운맛 페스티벌] 무대시스템 설치 및 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19661&mode=detail&page=1"
+    "2026 문화가 있는 산업단지 <우리동네 산단페스타_청년축제기획단> 참여 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19810&mode=detail&page=1",
+    "2026 문화가 있는 산업단지 <산단 아트크루> 참여자 모집 공고 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19809&mode=detail&page=1",
+    "[입찰공고] 2027년 치악예술관 및 댄싱공연장 청소, 경비 용역 입찰  | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19813&mode=detail&page=1",
+    "[입찰공고] 2027년 남산골문화센터 청소, 경비 용역 입찰 공고 | https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort=&no=19812&mode=detail&page=1"
    ],
    "status": "ok",
    "url": "https://www.wcf.or.kr/community/notice.php?tsort=4&msort=23&ssort="
@@ -1202,33 +1183,33 @@
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-jfac",
    "kind": "org",
    "links": 0,
    "name": "제주문화예술재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.jfac.kr"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-ifac",
    "kind": "org",
    "links": 0,
    "name": "인천문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.ifac.or.kr"
   },
   {
    "board": "art",
    "id": "org-hcf",
    "kind": "org",
-   "links": 55,
+   "links": 56,
    "name": "화성시문화재단",
-   "new": 0,
+   "new": 2,
    "sample": [
     "화성 뱃놀이 축제 | https://www.hcf.or.kr/hcf/305?chathead=%5B%EC%B6%95+%EC%A0%9C%5D%ED%99%94%EC%84%B1+%EB%B1%83%EB%86%80%EC%9D%B4+%EC%B6%95%EC%A0%9C",
     "정조 효 문화제/정조대왕 능행차(화성구간) | https://www.hcf.or.kr/hcf/306?chathead=%5B%EC%B6%95+%EC%A0%9C%5D%EC%A0%95%EC%A1%B0+%ED%9A%A8+%EB%AC%B8%ED%99%94%EC%A0%9C",
@@ -1242,7 +1223,7 @@
    "board": "art",
    "id": "org-sscf",
    "kind": "org",
-   "links": 16,
+   "links": 22,
    "name": "수성문화재단",
    "new": 0,
    "sample": [
@@ -1250,10 +1231,10 @@
     "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg3NTImc3RhcnRQYWdlPTAmbGlzdE5vPTUxNiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDI5JmNvZGU9YmlkJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=1",
     "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg3NTImc3RhcnRQYWdlPTAmbGlzdE5vPTUxNiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDI5JmNvZGU9YmlkJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=2",
     "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg2NDkmc3RhcnRQYWdlPTAmbGlzdE5vPTUxMiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDI5JmNvZGU9YmlkJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=0",
-    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg4MTImc3RhcnRQYWdlPTAmbGlzdE5vPTU3MiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=0",
-    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg4MTImc3RhcnRQYWdlPTAmbGlzdE5vPTU3MiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=1",
-    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTgwMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTU3MiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=0",
-    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTgwMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTU3MiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=1"
+    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg4OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTU4NyZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=0",
+    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg4OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTU4NyZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=1",
+    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg4MTImc3RhcnRQYWdlPTAmbGlzdE5vPTU4NyZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=0",
+    "DOWNLOAD | https://www.sscf.or.kr/bbs/bbs_download.php?mv_data=aWR4PTg4MTImc3RhcnRQYWdlPTAmbGlzdE5vPTU4NyZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0NDIyJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||&download=h&seq=1"
    ],
    "status": "ok",
    "url": "https://www.sscf.or.kr/pages/sub.htm?nav_code=new1628594429"
@@ -1264,12 +1245,12 @@
    "kind": "org",
    "links": 25,
    "name": "사천문화재단",
-   "new": 0,
+   "new": 1,
    "sample": [
+    "공고 공지 2027년 사천시문화예술회관 정기대관 및 기획공연 선정 결과  | https://www.sccf.or.kr/bbs/board.php?bo_table=notice&wr_id=974",
+    "공고 공지 2027년 사천미술관 하반기 정기대관 공고 작성자 : 사천문화 | https://www.sccf.or.kr/bbs/board.php?bo_table=notice&wr_id=973",
     "공고 공지 2027년 사천시문화예술회관 기획공연 공모 작성자 : 사천문화 | https://www.sccf.or.kr/bbs/board.php?bo_table=notice&wr_id=972",
     "공고 공지 2027년 사천시문화예술회관 정기대관 공고 작성자 : 사천문화 | https://www.sccf.or.kr/bbs/board.php?bo_table=notice&wr_id=971",
-    "공지 2026 꿈의 예술단 예비거점기관 지원사업 정산검증 추진 관련 개인 | https://www.sccf.or.kr/bbs/board.php?bo_table=notice&wr_id=970",
-    "공고 공지 ｢2026 꿈의 스튜디오 사천｣ 참여자 모집 공고 작성자 :  | https://www.sccf.or.kr/bbs/board.php?bo_table=notice&wr_id=969",
     "10 사천문화재단·극단 장자번덕, 2025 공연장상주단체육성지원사업 성료 | https://www.sccf.or.kr/bbs/board.php?bo_table=support2&wr_id=10",
     "9 사천 극단 장자번덕, 아동극<우리 비토> 통영 공연 작성일 : 202 | https://www.sccf.or.kr/bbs/board.php?bo_table=support2&wr_id=9",
     "8 연극 <봄이 오면> 예매 안내 작성일 : 2025.08.27 | https://www.sccf.or.kr/bbs/board.php?bo_table=support2&wr_id=8",
@@ -1284,25 +1265,25 @@
    "kind": "org",
    "links": 15,
    "name": "고창문화관광재단",
-   "new": 0,
+   "new": 2,
    "sample": [
-    "600 안내 [안내] 고창읍성 문화마실 한바퀴 스탬프 챌린지 이벤트 안내 | https://gctf.or.kr/web/board/1/4577",
-    "599 공고 [공고 제2026-106호] 2026 원로창작이음지원사업 참 | https://gctf.or.kr/web/board/1/4576",
-    "598 공고 [공고 제2026–103호] 그래서예술학교「갯벌인사이드」 참 | https://gctf.or.kr/web/board/1/4536",
-    "597 공고 [공고 제2026–102호] 그래서예술학교「동림을 보는 새로 | https://gctf.or.kr/web/board/1/4534"
+    "608 안내 2026 고창읍성 겨울 별빛마을 축제 연계 특별공연 안내 2 | https://gctf.or.kr/web/board/1/4621",
+    "607 안내 [안내]2026년 세계유산도시 고창 스탬프 투어 종료 안내  | https://gctf.or.kr/web/board/1/4620",
+    "606 안내 [안내] 「2026 고창문화살롱 함께하는 이야기」 '자연인  | https://gctf.or.kr/web/board/1/4618",
+    "605 공고 [공고 제2026-114호] 고창 방장산 인증 챌린지 운영  | https://gctf.or.kr/web/board/1/4616"
    ],
    "status": "ok",
    "url": "https://gctf.or.kr/web/board/1/postList"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://www.dangjinart.kr:444",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-dangjinart",
    "kind": "org",
    "links": 0,
    "name": "당진문화재단",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://www.dangjinart.kr:444"
   },
   {
@@ -1323,93 +1304,93 @@
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-seochocf",
    "kind": "org",
    "links": 0,
    "name": "서초문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.seochocf.or.kr/site/main/home"
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='www.songpafac.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-songpafac",
    "kind": "org",
    "links": 0,
    "name": "송파문화재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://www.songpafac.or.kr"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://yfac.kr/main/main.do",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-yfac",
    "kind": "org",
    "links": 0,
    "name": "양천문화재단",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://yfac.kr/main/main.do"
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='www.ydct.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-ydct",
    "kind": "org",
    "links": 0,
    "name": "영덕문화관광재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://www.ydct.org"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://www.ucf.or.kr:478",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-ucf",
    "kind": "org",
    "links": 0,
    "name": "울주문화재단",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://www.ucf.or.kr:478"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-jnfac",
    "kind": "org",
    "links": 0,
    "name": "중랑문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.jnfac.or.kr"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://www.hbcf.or.kr/front",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-hbcf",
    "kind": "org",
    "links": 0,
    "name": "행복북구문화재단",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://www.hbcf.or.kr/front"
   },
   {
    "board": "art",
    "id": "org-gcart",
    "kind": "org",
-   "links": 13,
+   "links": 10,
    "name": "과천문화재단",
-   "new": 0,
+   "new": 1,
    "sample": [
-    "2027년 과천시립예술단 찾아가는 음악회 신청 공고 | https://www.gcart.or.kr/kr/commu/noticeView.do?noticeType=A&bbsIdx=1940",
-    "[티켓 오픈 안내] 한국마사회와 함께하는 송년콘서트 'Finale' 티켓 | https://www.gcart.or.kr/kr/commu/noticeView.do?noticeType=A&bbsIdx=1924",
-    "[티켓 오픈 안내] 뮤지컬 <오지게 재밌는 가시나들> 티켓 안내 | https://www.gcart.or.kr/kr/commu/noticeView.do?noticeType=A&bbsIdx=1914",
-    "(재)과천문화재단 금고 지정 공개경쟁 재공고 | https://www.gcart.or.kr/kr/commu/noticeView.do?bbsIdx=1942&pageIndex=1&searchCondition=&searchKeyword=&bbsCategory="
+    "(재)과천문화재단 금고 지정 결과 공고 | https://www.gcart.or.kr/kr/commu/noticeView.do?bbsIdx=1958&pageIndex=1&searchCondition=&searchKeyword=&bbsCategory=",
+    "2026년 과천시민회관 예술강좌실·연습실 상시대관 신청 안내(12월) | https://www.gcart.or.kr/kr/commu/noticeView.do?bbsIdx=1955&pageIndex=1&searchCondition=&searchKeyword=&bbsCategory=",
+    "(재)과천문화재단 금고 지정 공개경쟁 재공고 | https://www.gcart.or.kr/kr/commu/noticeView.do?bbsIdx=1942&pageIndex=1&searchCondition=&searchKeyword=&bbsCategory=",
+    "2027년 과천시립예술단 찾아가는 음악회 신청 공고 | https://www.gcart.or.kr/kr/commu/noticeView.do?bbsIdx=1940&pageIndex=1&searchCondition=&searchKeyword=&bbsCategory="
    ],
    "status": "ok",
    "url": "https://www.gcart.or.kr/kr/commu/noticeList.do"
@@ -1420,12 +1401,12 @@
    "kind": "org",
    "links": 21,
    "name": "담양군문화재단",
-   "new": 0,
+   "new": 1,
    "sample": [
-    "2026 담양대나무아지트축제 <특별한 상상, 대나무아지트> 참가가족 연락 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/455/board_cd/4010",
     "[공지] (재)담양군문화재단 카카오톡 채널 이용 안내 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/396/board_cd/4010",
-    "담양 AI×사람 명사 초청 특별 강연회 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/458/board_cd/4010",
-    "[안내]「2026 전남광주는 공연중」 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/457/board_cd/4010",
+    "[2026 행복전남 문화지소] 여행자들의 수다 참여자 모집 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/461/board_cd/4010",
+    "[2026 행복전남 문화지소] 담양여행, 한 단어로 말해요 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/460/board_cd/4010",
+    "더존비즈온 APO 백업서비스 침해사고에 따른 개인정보 유출 가능성 안내 | https://www.damyangcf.or.kr/user/board/view/board_cd/4010/wr_no/459/board_cd/4010",
     "2026 담양대나무아지트축제 <특별한 상상, 대나무아지트> 참가 가족 선 | https://www.damyangcf.or.kr/user/board/view/board_cd/4030/wr_no/206/board_cd/4030",
     "2026 담양대나무아지트축제 <특별한 상상, 대나무아지트> 참가 가족 모 | https://www.damyangcf.or.kr/user/board/view/board_cd/4030/wr_no/205/board_cd/4030",
     "2026 <담양 포-레스트 페스타> 마켓 부스 운영자 모집 공고 | https://www.damyangcf.or.kr/user/board/view/board_cd/4030/wr_no/204/board_cd/4030",
@@ -1436,71 +1417,71 @@
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='www.mycf.or.kr', port=443): Max retries exceeded with url: /main (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-mycf",
    "kind": "org",
    "links": 0,
    "name": "밀양문화관광재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://www.mycf.or.kr/main"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-ansanart",
    "kind": "org",
    "links": 0,
    "name": "안산문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.ansanart.com"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-gfac",
    "kind": "org",
    "links": 0,
    "name": "관악문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.gfac.or.kr"
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='hub.cfac.or.kr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-hub-cfac",
    "kind": "org",
    "links": 0,
    "name": "천안문화재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://hub.cfac.or.kr"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-gongjucf",
    "kind": "org",
    "links": 0,
    "name": "공주문화관광재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.gongjucf.or.kr"
   },
   {
    "board": "art",
    "id": "org-ywcf",
    "kind": "org",
-   "links": 41,
+   "links": 42,
    "name": "영월문화관광재단",
-   "new": 1,
+   "new": 2,
    "sample": [
+    "2026년 영락(樂)잇데이 지역문화예술 발전 유공자 선정 결과 공고 | https://www.ywcf.or.kr/notices/3568",
+    "[제60회 단종문화제] 슬로건 공모전 결과 발표 일정 변경 안내 | https://www.ywcf.or.kr/notices/3547",
     "2027년 (재) 영월문화관광재단 영월청소년오케스트라 단원 모집 공고 | https://www.ywcf.or.kr/notices/3545",
     "[2026년 문화광부학교]농한기 시민강사 프로젝트_수강생 모집 공고 | https://www.ywcf.or.kr/notices/3543",
-    "[2027년 제60회 단종문화제] 슬로건 공모전 안내 | https://www.ywcf.or.kr/notices/3542",
-    "[2026 영락(樂)잇데이] 지역문화예술 발전 유공자 추천 공고 | https://www.ywcf.or.kr/notices/3539",
     "지구도 연습이 필요해 <Re:마켓> 참가자 모집 | https://www.ywcf.or.kr/contest/3247",
     "🌟 구석구석 문화가 있는 영월 🌟 영유아 문화예술교육 프로그램 <토닥토닥 | https://www.ywcf.or.kr/contest/3023",
     "2026년 「문화, 예월 아카이버(Archiver)」 모집 공고 | https://www.ywcf.or.kr/contest/2744",
@@ -1511,55 +1492,55 @@
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-yctf",
    "kind": "org",
    "links": 0,
    "name": "영주문화관광재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.yctf.or.kr"
   },
   {
    "board": "art",
    "id": "org-ypcf",
    "kind": "org",
-   "links": 24,
+   "links": 26,
    "name": "양평문화재단",
    "new": 0,
    "sample": [
+    "양평문화재단 차량 진입 및 주차 불가 안내(12/15~16) | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177001837&t=board",
     "2026년 새해 인사 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=169245138&t=board",
     "[중요] 문화재단 직원 사칭 연락 주의 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=167709449&t=board",
-    "양평문화재단 <차량 2부제> 시행 안내 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=170863277&t=board",
-    "생활문화센터 출입문 일시 통제 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168933149&t=board",
+    "양평문화재단 공개감사 안내문 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176906644&t=board",
+    "양평문화재단 차량 진입 및 주차 불가 안내(12/15~16) | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177001837&t=board",
     "2026년 새해 인사 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=169245138&t=board",
     "[중요] 문화재단 직원 사칭 연락 주의 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=167709449&t=board",
-    "양평문화재단 <차량 2부제> 시행 안내 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=170863277&t=board",
-    "생활문화센터 출입문 일시 통제 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=168933149&t=board"
+    "양평문화재단 공개감사 안내문 | https://www.ypcf.or.kr/notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176906644&t=board"
    ],
    "status": "ok",
    "url": "https://www.ypcf.or.kr/notice"
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='seosancf.or.kr', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='seosancf.or.kr', port=443): Failed to establish a new connec",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-seosancf",
    "kind": "org",
    "links": 0,
    "name": "서산문화재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://seosancf.or.kr"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-pcfac",
    "kind": "org",
    "links": 0,
    "name": "포천문화관광재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.pcfac.or.kr"
   },
   {
@@ -1568,36 +1549,36 @@
    "kind": "org",
    "links": 27,
    "name": "전통공연예술진흥재단",
-   "new": 0,
+   "new": 1,
    "sample": [
     "주요일정 안내 일정 바로가기 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=24760&menuNo=300017&pageIndex=1",
     "2027년 전통공연창작마루 상반기 정기대관 공모 | https://www.kotpa.org/ucms/bbs/B0000021/view.do?nttId=25327&menuNo=300008&pageIndex=1",
     "국악공연 길라잡이 육성 교육과정 참가자 모집 공고 | https://www.kotpa.org/ucms/bbs/B0000021/view.do?nttId=25324&menuNo=300008&pageIndex=1",
     "2026 청년성장동력 지원 사업 국악창업 실습 교육 참가자 모집 공고 | https://www.kotpa.org/ucms/bbs/B0000021/view.do?nttId=25312&menuNo=300008&pageIndex=1",
     "주요일정 안내 일정 바로가기 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=24760&menuNo=300017&pageIndex=1",
+    "2027년도 전통공연창작마루 상반기 정기대관 심사 결과 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=25344&menuNo=300017&pageIndex=1",
     "2026년도 문화체육관광부 주관 기타공공기관 및 단체 고객만족도 조사 관 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=25337&menuNo=300017&pageIndex=1",
-    "2026년 제5차 직원(정규직) 채용 최종 결과 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=25336&menuNo=300017&pageIndex=1",
-    "2026년 제5차 직원(정규직) 채용 서류심사 결과 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=25334&menuNo=300017&pageIndex=1"
+    "2026년 제5차 직원(정규직) 채용 최종 결과 | https://www.kotpa.org/ucms/bbs/B0000001/view.do?nttId=25336&menuNo=300017&pageIndex=1"
    ],
    "status": "ok",
    "url": "https://www.kotpa.org/ucms/bbs/B0000021/list.do?menuNo=300008"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-hongju",
    "kind": "org",
    "links": 0,
    "name": "홍주문화관광재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://hongju.or.kr"
   },
   {
    "board": "art",
    "id": "org-jjct",
    "kind": "org",
-   "links": 26,
+   "links": 28,
    "name": "진주문화관광재단",
    "new": 0,
    "sample": [
@@ -1615,68 +1596,68 @@
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-guroartsvalley",
    "kind": "org",
    "links": 0,
    "name": "구로문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.guroartsvalley.or.kr/user/home.do"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-dgfca",
    "kind": "org",
    "links": 0,
    "name": "대구문화예술진흥원",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://dgfca.or.kr/main"
   },
   {
    "board": "art",
-   "detail": "HTTP 404: https://www.bsjincf.or.kr/main.php",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-bsjincf",
    "kind": "org",
    "links": 0,
    "name": "부산진문화재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://www.bsjincf.or.kr/main.php"
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='gunwi3964.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-gunwi3964",
    "kind": "org",
    "links": 0,
    "name": "군위문화관광재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://gunwi3964.org"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-namdongcf",
    "kind": "org",
    "links": 0,
    "name": "남동문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.namdongcf.or.kr/user/index.php"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-guriart",
    "kind": "org",
    "links": 0,
    "name": "구리문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.guriart.or.kr"
   },
   {
@@ -1685,100 +1666,100 @@
    "kind": "org",
    "links": 15,
    "name": "고성문화재단",
-   "new": 0,
+   "new": 2,
    "sample": [
-    "고성문화재단 5주년 기념 포럼 <마음의 비무장지대, 다시 마주하다> 운영 | https://goseongcf.or.kr/notify/1023",
-    "고성문화재단 5주년 기념 전시 <고성 끝, 경계를 넘어> 운영 H 인기글 | https://goseongcf.or.kr/notify/1022",
-    "[달홀영화관 11월 기획프로그램] '영화와 함께하는 빛나는 자개공예' 참 | https://goseongcf.or.kr/notify/1013",
-    "2026년 (재)고성문화재단 달홀문화센터 정기대관 결과공고 H 인기글 | https://goseongcf.or.kr/notify/947"
+    "고성문화재단 기간제근로자(달홀영화관 보조인력) 서류심사 합격자 발표 및  | https://goseongcf.or.kr/notify/1031",
+    "고성문화재단 기간제근로자(휴직자 대체인력) 서류심사 합격자 발표 및 면접 | https://goseongcf.or.kr/notify/1030",
+    "고성문화재단 달홀영화관 보조인력(기간제근로자) 채용 공고 H 인기글 | https://goseongcf.or.kr/notify/1029",
+    "고성문화재단 휴직자 대체인력(기간제근로자) 채용 공고 H 인기글 | https://goseongcf.or.kr/notify/1027"
    ],
    "status": "ok",
    "url": "https://goseongcf.or.kr/notify"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-gcfac",
    "kind": "org",
    "links": 0,
    "name": "금천문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://gcfac.or.kr/mpage"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-snart",
    "kind": "org",
    "links": 0,
    "name": "성남문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.snart.or.kr"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://tyhansancf.or.kr",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-tyhansancf",
    "kind": "org",
    "links": 0,
    "name": "통영문화재단",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://tyhansancf.or.kr"
   },
   {
    "board": "art",
    "id": "org-gucf",
    "kind": "org",
-   "links": 16,
+   "links": 18,
    "name": "구미문화재단",
    "new": 0,
    "sample": [
-    "구미문화재단 홈페이지 게시판(문화소식, 시민소식) 이용 방법 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000000801&page=1&searchTxt=&searchDiv=",
-    "구미 문화예술 아카이브 예술인/단체 정보 등록 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000001053&page=1&searchTxt=&searchDiv=",
-    "구미생활문화센터 시민인식조사(설문) 참여 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003268&page=1&searchTxt=&searchDiv=",
-    "2026 구미시 야외무대 11~12월 공연 신청안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003192&page=1&searchTxt=&searchDiv=",
-    "구미문화재단 홈페이지 게시판(문화소식, 시민소식) 이용 방법 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000000801&page=1&searchTxt=&searchDiv=",
-    "구미 문화예술 아카이브 예술인/단체 정보 등록 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000001053&page=1&searchTxt=&searchDiv=",
-    "구미생활문화센터 시민인식조사(설문) 참여 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003268&page=1&searchTxt=&searchDiv=",
-    "2026 구미시 야외무대 11~12월 공연 신청안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003192&page=1&searchTxt=&searchDiv="
+    "구미영상미디어센터 홈페이지 운영 중단 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003378&page=1&searchTxt=&searchDiv=",
+    "구미영상미디어센터 장비 대여 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003440&page=1&searchTxt=&searchDiv=",
+    "구미생활문화센터 시민인식조사(설문) 기프티콘 당첨자 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003400&page=1&searchTxt=&searchDiv=",
+    "2026 야외무대 형곡전망대 11~12월 수시대관 접수 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003361&page=1&searchTxt=&searchDiv=",
+    "구미영상미디어센터 홈페이지 운영 중단 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003378&page=1&searchTxt=&searchDiv=",
+    "구미영상미디어센터 장비 대여 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003440&page=1&searchTxt=&searchDiv=",
+    "구미생활문화센터 시민인식조사(설문) 기프티콘 당첨자 안내 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003400&page=1&searchTxt=&searchDiv=",
+    "2026 야외무대 형곡전망대 11~12월 수시대관 접수 | https://gucf.or.kr/Notice?menuId=MENU_0000000028&mode=detl&nttId=NTT_0000003361&page=1&searchTxt=&searchDiv="
    ],
    "status": "ok",
    "url": "https://gucf.or.kr/Notice?menuId=MENU_0000000028"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-kofice",
    "kind": "org",
    "links": 0,
    "name": "한국국제문화교류진흥원",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://kofice.or.kr"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-uwcf",
    "kind": "org",
    "links": 0,
    "name": "고래문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.uwcf.or.kr/index_main.jsp"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-nsart",
    "kind": "org",
    "links": 0,
    "name": "광주시문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.nsart.or.kr/index.do"
   },
   {
@@ -1787,36 +1768,36 @@
    "kind": "org",
    "links": 15,
    "name": "광진문화재단",
-   "new": 0,
+   "new": 3,
    "sample": [
-    "2027년 상반기 나루아트센터⦁광진어린이공연장 정기대관 공고(마감) | https://www.naruart.or.kr/community/notice_view.php?idx=13239&page=1",
-    "[안내](재)광진문화재단 (광진구) 거주지 인증 방법 | https://www.naruart.or.kr/community/notice_view.php?idx=13216&page=1",
-    "2026년 하반기 광진생활문화센터 대관안내 | https://www.naruart.or.kr/community/notice_view.php?idx=13140&page=1",
-    "(재)광진문화재단 공연장 운영시설 홍보물 제작 및 게첨 매뉴얼(2026. | https://www.naruart.or.kr/community/notice_view.php?idx=13090&page=1"
+    "광진문화재단 광진생활문화센터 임시 휴관 안내 | https://www.naruart.or.kr/community/notice_view.php?idx=13322&page=1",
+    "광진문화재단 나루아트센터 정상 운영 안내 | https://www.naruart.or.kr/community/notice_view.php?idx=13321&page=1",
+    "2026 재단 운영 만족도 조사 실시 | https://www.naruart.or.kr/community/notice_view.php?idx=13311&page=1",
+    "2027년 상반기 나루아트센터 · 광진어린이공연장 수시대관 1차 공고(마 | https://www.naruart.or.kr/community/notice_view.php?idx=13307&page=1"
    ],
    "status": "ok",
    "url": "https://www.naruart.or.kr/community/notice_list.php"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-sbculture",
    "kind": "org",
    "links": 0,
    "name": "성북문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.sbculture.or.kr/culture/main/main.do"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://www.geojeart.or.kr/index.asp",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-geojeart",
    "kind": "org",
    "links": 0,
    "name": "거제시문화예술재단",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://www.geojeart.or.kr/index.asp"
   },
   {
@@ -1827,14 +1808,14 @@
    "name": "나주문화재단",
    "new": 0,
    "sample": [
-    "(재)나주문화재단 금고 지정 신청 공고 새로운글 | https://www.njcf.or.kr/www/community/notices?idx=971&mode=view",
+    "(재)나주문화재단 금고 지정 신청 재공고 | https://www.njcf.or.kr/www/community/notices?idx=986&mode=view",
+    "(재)나주문화재단 금고 지정 신청 공고 | https://www.njcf.or.kr/www/community/notices?idx=971&mode=view",
     "2026 행복전남 문화지소 <로컬크리에이터 거버넌스> 참여신청 .. | https://www.njcf.or.kr/www/community/notices?idx=870&mode=view",
     "소규모 특화 축제 전라유람」 나주목사 행렬 운영 용역 제안서 평.. | https://www.njcf.or.kr/www/community/notices?idx=785&mode=view",
-    "「2026 대한민국 예술과 기업 동반성장 대상 지원사업」 참여 .. | https://www.njcf.or.kr/www/community/notices?idx=684&mode=view",
-    "(재)나주문화재단 금고 지정 신청 공고 새로운글 | https://www.njcf.or.kr/www/community/notices?idx=971&mode=view",
+    "(재)나주문화재단 금고 지정 신청 재공고 | https://www.njcf.or.kr/www/community/notices?idx=986&mode=view",
+    "(재)나주문화재단 금고 지정 신청 공고 | https://www.njcf.or.kr/www/community/notices?idx=971&mode=view",
     "2026 행복전남 문화지소 <로컬크리에이터 거버넌스> 참여신청 .. | https://www.njcf.or.kr/www/community/notices?idx=870&mode=view",
-    "소규모 특화 축제 전라유람」 나주목사 행렬 운영 용역 제안서 평.. | https://www.njcf.or.kr/www/community/notices?idx=785&mode=view",
-    "「2026 대한민국 예술과 기업 동반성장 대상 지원사업」 참여 .. | https://www.njcf.or.kr/www/community/notices?idx=684&mode=view"
+    "소규모 특화 축제 전라유람」 나주목사 행렬 운영 용역 제안서 평.. | https://www.njcf.or.kr/www/community/notices?idx=785&mode=view"
    ],
    "status": "ok",
    "url": "https://www.njcf.or.kr/www/community"
@@ -1843,14 +1824,14 @@
    "board": "art",
    "id": "org-yjcf",
    "kind": "org",
-   "links": 16,
+   "links": 13,
    "name": "여주세종문화관광재단",
-   "new": 0,
+   "new": 1,
    "sample": [
-    "[빈집 예술공간] 2027년 「빈집 예술공간 1층 전시실」 대관전시 공고 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2578&searchField=&searchText=",
-    "2027년 금은모래 작은미술관 대관전시 공고 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2577&searchField=&searchText=",
-    "「2026 여주 무비데이(Movie Day)」 운영 안내 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2576&searchField=&searchText=",
-    "[아트뮤지엄 려] 2027년 전시 공모 선정 공고 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2564&searchField=&searchText="
+    "2027년 상반기 여주세종문화관광재단 공연시설 대관 신청 안내 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2580&searchField=&searchText=",
+    "여주관광순환버스 로컬파트너(제휴처) 상시 모집 공고 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2523&searchField=&searchText=",
+    "[중요] 공공기관 사칭 주의하세요!! | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2428&searchField=&searchText=",
+    "여주관광순환버스 이용 안내 | https://www.yjcf.or.kr/brd/board/200/L/menu/341?brdType=R&thisPage=1&bbIdx=2394&searchField=&searchText="
    ],
    "status": "ok",
    "url": "https://www.yjcf.or.kr/brd/board/200/L/menu/341"
@@ -1873,68 +1854,68 @@
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-gsctf",
    "kind": "org",
    "links": 0,
    "name": "경산문화관광재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://gsctf.or.kr"
   },
   {
    "board": "art",
-   "detail": "HTTPSConnectionPool(host='www.chilgokctf.or.kr', port=443): Max retries exceeded with url: /ctf/main.do (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ve",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-chilgokctf",
    "kind": "org",
    "links": 0,
    "name": "칠곡문화관광재단",
    "new": 0,
-   "status": "error",
+   "status": "skipped",
    "url": "https://www.chilgokctf.or.kr/ctf/main.do"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-namhaetour",
    "kind": "org",
    "links": 0,
    "name": "남해군관광문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.namhaetour.org/main.web"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-bpcf",
    "kind": "org",
    "links": 0,
    "name": "인천시부평구문화재단",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.bpcf.or.kr/bpcf/main/main.do"
   },
   {
    "board": "art",
-   "detail": "robots.txt가 수집을 막음: https://www.acc.go.kr",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-acc",
    "kind": "org",
    "links": 0,
    "name": "국립아시아문화전당",
    "new": 0,
-   "status": "robots",
+   "status": "skipped",
    "url": "https://www.acc.go.kr"
   },
   {
    "board": "art",
-   "detail": "홈페이지에서 공지·공모 게시판을 찾지 못함. orgs.yaml에 board_url을 적어주세요",
+   "detail": "게시판 찾기 순서 대기 중 (하루 60곳씩)",
    "id": "org-mmca",
    "kind": "org",
    "links": 0,
    "name": "국립현대미술관",
    "new": 0,
-   "status": "empty",
+   "status": "skipped",
    "url": "https://www.mmca.go.kr"
   }
  ]

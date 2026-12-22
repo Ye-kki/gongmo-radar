@@ -2,48 +2,6 @@
  "calls": [
   {
    "ageLimit": null,
-   "altUrls": [
-    "https://www.gbcf.or.kr/load.asp?subPage=510.view&cate=&idx=1912&searchValue=&searchType=&page=1"
-   ],
-   "announceDate": null,
-   "board": "art",
-   "cats": [
-    "art",
-    "youth"
-   ],
-   "checkReasons": [
-    "마감일 원문 대조 실패",
-    "AI 확신 낮음"
-   ],
-   "confidence": "low",
-   "deadline": "2026-10-17",
-   "deadlineNote": "18:00 종료. 현재(2026-11-01) 이미 마감됨",
-   "eligibility": "청년작가 대상 (세부 자격은 원문에 없음, 첨부 원서 서식 확인 필요)",
-   "fit": [
-    "yekki"
-   ],
-   "foundAt": "2026-10-30",
-   "fp": "97ed6855b565ec37",
-   "id": "4efa36fa9fdd",
-   "individualOk": null,
-   "needsCheck": true,
-   "org": "미확인 (원문에 주최 기관 미기재, 관련 링크 gbcf.or.kr)",
-   "region": "전국",
-   "relevance": 2,
-   "sources": [
-    "강북문화재단",
-    "아트앤컬처 공모란"
-   ],
-   "startDate": "2026-10-12",
-   "summary": "청년 작가를 대상으로 한 시각예술 특별기획 공모다. 원문에 세부 자격과 지원 내용이 없고 접수는 이미 끝났다.",
-   "support": [],
-   "supportAmount": null,
-   "title": "청년작가 특별기획 공모",
-   "updatedAt": "2026-11-01",
-   "url": "https://www.art-culture.co.kr/magazine_contest/2178"
-  },
-  {
-   "ageLimit": null,
    "announceDate": null,
    "board": "art",
    "cats": [
@@ -2209,6 +2167,44 @@
    "announceDate": null,
    "board": "art",
    "cats": [
+    "art",
+    "residency"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-11-26",
+   "deadlineNote": "18시 마감. 현재(2026-12-22) 기준 마감되어 신청 불가",
+   "eligibility": "공고일 기준 광주·전남에 주소지를 두고, 최근 5년 중 해당 지역 거주 3년 이상, 최근 3년 내 시각예술 전시 실적 2건 이상인 예술가 (팀은 최대 2인, 전원 충족)",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "573d1dfaf403d0da",
+   "id": "e9c0dcd30543",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "아시아문화전당(ACC)",
+   "region": "광주",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-11-16",
+   "summary": "ACC 창·제작 인프라를 활용해 신작을 만들고 발표하는 6팀(개인 5, 팀 1) 규모의 시각예술 레지던시로, 작품제작비 1,000만원과 팀별 워크룸을 지원한다. 접수는 이미 끝났다.",
+   "support": [
+    "fund",
+    "space",
+    "exhibit"
+   ],
+   "supportAmount": null,
+   "title": "2027 ACC 시각예술 레지던시 모집",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2273"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
     "design",
     "overseas"
    ],
@@ -3613,6 +3609,42 @@
    "announceDate": null,
    "board": "art",
    "cats": [
+    "art",
+    "residency"
+   ],
+   "checkReasons": [
+    "마감일 원문 대조 실패"
+   ],
+   "confidence": "medium",
+   "deadline": "2026-12-12",
+   "deadlineNote": "18시 마감. 오늘(12/22) 기준 이미 마감됨",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "81ccafade1f3feaf",
+   "id": "950e10050455",
+   "individualOk": null,
+   "needsCheck": true,
+   "org": "아트인포 (원문 출처: 아트앤컬처)",
+   "region": "대구",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-03",
+   "summary": "대구 지역에서 2027년 창작지원 대상 작가를 1월에 모집하는 공고다. 본문에 자격과 지원 내용이 없어 제목 기준으로만 정리했으며, 접수는 이미 끝났다.",
+   "support": [],
+   "supportAmount": null,
+   "title": "2027년 창작지원 작가모집 (1월) - 대구",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2313"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
     "residency",
     "overseas",
     "art"
@@ -3684,6 +3716,45 @@
    "url": "https://www.art-culture.co.kr/magazine_contest/2229"
   },
   {
+   "ageLimit": "신진 창작자: 공고일(2026.12.02) 기준 만 18세 이상 만 39세 이하. 전문 창작자: 연령 제한 없음",
+   "announceDate": "2026-12-22",
+   "board": "art",
+   "cats": [
+    "goods",
+    "design",
+    "local"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-16",
+   "deadlineNote": "18시 마감. 오늘(2026-12-22) 기준 이미 마감",
+   "eligibility": "전국 신진·전문 창작자(개인 또는 팀). 전문 창작자는 관련 분야 5년 이상 경력 증빙 필요. 안성유기 등 지역 자원 활용 디자인 제안",
+   "fit": [
+    "pixel",
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "c8ccd8ec72787a74",
+   "id": "18ca55b5bdc2",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "안성시 (문화도시 조성사업, 공모전 운영사무국)",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-07",
+   "summary": "안성의 역사·문화 자원과 지역 공예 기술을 활용한 아트굿즈 디자인을 모집한다. 선정작은 저작권 양도 후 시제품 제작과 판로 연계로 이어진다.",
+   "support": [
+    "prize",
+    "commercial"
+   ],
+   "supportAmount": "총 시상금 6,500만원 (신진 2,600만원, 전문 3,900만원). 선정작 시제품 양산·판로 연계 후속 지원",
+   "title": "2026 안성 아트굿즈 공모전",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2321"
+  },
+  {
    "ageLimit": null,
    "announceDate": null,
    "board": "art",
@@ -3719,6 +3790,42 @@
    "supportAmount": null,
    "title": "SHAPES 2026 — International Open Call for Product & Object Design",
    "url": "https://www.theartlist.com/shapes-2026-international-open-call-for-product-object-design"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": "2026-12-24",
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-18",
+   "deadlineNote": "23:59 마감 (목록 기준). 접수 완료에는 신청서 제출과 심사비 납부 모두 필요",
+   "eligibility": "학력·경력 무관, 개인 또는 2인 이하 단체, 회화·판화·드로잉·사진·조형 등 시각예술 전 분야",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "ab69254e7c7ffa6f",
+   "id": "80d97a29746a",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "ARTFESTA (포힘주식회사)",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-11-19",
+   "summary": "50만 원 이하 작품 2점을 출품해 World ARTFESTA 2027 특별존에서 전시·판매하는 시각예술 공모다. 판매 수수료가 없고 우수작가에게는 홍보와 아트상품 협업 기회가 주어진다. 접수 마감이 지났다.",
+   "support": [
+    "exhibit",
+    "commercial"
+   ],
+   "supportAmount": "전시 부스 무료, 판매 수수료 0%, 심사비 50,000원, 우수 3인 홍보·IP 협업",
+   "title": "Project EASY 2027 모집요강",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2293"
   },
   {
    "ageLimit": "21세 이상",
@@ -3760,6 +3867,189 @@
   },
   {
    "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art",
+    "local"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-20",
+   "deadlineNote": "23시 59분 마감. 오늘(2026-12-22) 기준 이미 마감",
+   "eligibility": "시각예술 분야에서 활동하는 예술인(개인) 또는 단체. 관악구 거주·활동 예술인과 장애예술인은 심사 가점 5점",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "0bec45fa26e9b90a",
+   "id": "34262b0aef7d",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "관악문화재단",
+   "region": "서울",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-03",
+   "summary": "회화, 조각, 설치, 공예 등 시각예술 작가가 관악아트홀 전시실을 기획 전시할 수 있도록 대관료를 면제해 주는 공모다. 2027년 1월 18일부터 2월 28일 사이 3회차 운영된다.",
+   "support": [
+    "space",
+    "exhibit"
+   ],
+   "supportAmount": "대관료 전액 면제(셋업·철수일 포함), 재단 보유 기자재 일부 지원, 재단 홈페이지·SNS 홍보. 선정 3건 이내",
+   "title": "2027 관악아트홀 전시실 기획대관사업 공모",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2328"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": "2026-12-22",
+   "board": "art",
+   "cats": [
+    "goods",
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-20",
+   "deadlineNote": "오늘(12.22) 기준 접수 마감됨. 1차 결과 발표 2026.12.22 예정.",
+   "eligibility": "학생, 일반인, 디자인 전공자, 현직 디자이너 누구나 참여 가능. 1인 최대 2작품. AI 생성 디자인은 제외.",
+   "fit": [
+    "pixel"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "f8d16e7d50a04bc6",
+   "id": "2d995b738ef9",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "끄라몽",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "콘테스트코리아 미술·디자인",
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-04",
+   "summary": "겨울을 주제로 한 일러스트·캐릭터·그래픽 디자인을 모집하며, 선정작은 티셔츠·굿즈로 출시되고 판매 수익이 생긴다. 2차는 네티즌 투표로 최종작을 정한다.",
+   "support": [
+    "prize",
+    "commercial"
+   ],
+   "supportAmount": "1등 상금 50만원 + 상패, 2·3등 각 5만원 적립금, 참가자 전원 적립금",
+   "title": "제85회 CRAMONG WINTER 디자인 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090030"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art",
+    "residency",
+    "overseas"
+   ],
+   "checkReasons": [],
+   "confidence": "medium",
+   "deadline": "2026-12-21",
+   "deadlineNote": "18시 마감. 오늘(2026-12-22) 기준 이미 마감",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "2fa2bba8e14ad56d",
+   "id": "e5bcbbe1f40a",
+   "individualOk": null,
+   "needsCheck": false,
+   "org": "서울문화재단",
+   "region": "서울",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-09",
+   "summary": "서울문화재단과 홍콩 WestK의 예술가 레지던시 교류 프로그램에 참여할 시각예술가를 뽑는 공모다. 본문에 세부 자격과 지원 내용이 없어 관련 링크에서 확인해야 한다.",
+   "support": [],
+   "supportAmount": null,
+   "title": "2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2323"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art",
+    "residency"
+   ],
+   "checkReasons": [
+    "마감일 원문 대조 실패"
+   ],
+   "confidence": "medium",
+   "deadline": "2026-12-24",
+   "deadlineNote": "18시 마감",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "52d851e94be36835",
+   "id": "18b601529a50",
+   "individualOk": null,
+   "needsCheck": true,
+   "org": "원문 미기재 (관련 링크: culture.asan.go.kr)",
+   "region": "충남",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-15",
+   "summary": "2027년 상반기 창작마루에 입주할 크리에이터를 모집하는 미술 분야 창작공간 입주 공고다.",
+   "support": [
+    "space"
+   ],
+   "supportAmount": null,
+   "title": "2027년 상반기 입주 크리에이터 모집 <송곡 은행나무 창작마루>",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2348"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "medium",
+   "deadline": "2026-12-27",
+   "deadlineNote": "원문 일정은 공모 마감일만 명시, 시각 표기 없음 (글 머리 행사기간 종료 18:00)",
+   "eligibility": "모집분야(회화, 사진, 조각 및 인스톨레이션, 퍼포먼스, 영상 & 뉴미디어) 작가. 지역·나이 등 세부 자격은 원문에 없음",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "c2763649483ce34e",
+   "id": "2830e387e0aa",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "CICA 미술관",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-11-25",
+   "summary": "CICA 미술관이 회화·사진·조각 및 설치·퍼포먼스·영상·뉴미디어 작가를 선정해 일주일간 개인전을 열고, e북 'CICA Art Now 2027' 수록과 출판 기회를 준다.",
+   "support": [
+    "exhibit"
+   ],
+   "supportAmount": null,
+   "title": "작가 공모: CICA 2027 상반기 현대 미술 작가 개인전 시리즈",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2281"
+  },
+  {
+   "ageLimit": null,
    "announceDate": "2027-02-15",
    "cats": [
     "design"
@@ -3787,6 +4077,44 @@
    ],
    "title": "제14회 한옥디자인 국제 공모전",
    "url": "https://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=19&gbn=view&gp=1&ix=109966"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "goods",
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-29",
+   "deadlineNote": "18시까지 (우편·방문 접수는 마감일 18시까지 접수처 도착분 유효)",
+   "eligibility": "누구나 참가 가능(개인 또는 3인 이하 팀), 지역 제한 없음, 다작 가능하나 중복 시상 없음",
+   "fit": [
+    "pixel"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "7439533ba54d41c2",
+   "id": "8d4cf9da5a25",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "종로구의회",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "콘테스트코리아 미술·디자인",
+    "위비티 디자인·캐릭터",
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-02",
+   "summary": "종로구의회의 정체성을 상징하는 밝은 성격의 홍보 캐릭터와 명칭을 공모하며, 입상작에 상금을 지급한다.",
+   "support": [
+    "prize"
+   ],
+   "supportAmount": "총상금 250만원 (대상 150만원, 최우수 50만원, 우수 25만원×2, 참가상 커피쿠폰)",
+   "title": "종로구의회 홍보용 캐릭터 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035"
   },
   {
    "ageLimit": "연령 및 경력 제한 없음",
@@ -3828,6 +4156,42 @@
   },
   {
    "ageLimit": null,
+   "announceDate": "2027-01-05",
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-30",
+   "deadlineNote": "23시 59분",
+   "eligibility": "미술시장 진입·도약을 준비하는 평면 작업 작가 (주요 작품 자료 검토 후 선발)",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "bcc5ed42b974be7e",
+   "id": "c7ec10177f9a",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "맨션나인(MANSION9)",
+   "region": "전국",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": null,
+   "summary": "평면 작업 작가 12인을 뽑아 8주 과정으로 기획단체전, 화랑 크리틱, 해외 온라인 아트 플랫폼 등록, 아트 비즈니스 강의를 제공한다. 참가비가 있는 유료 프로그램이며 지원금은 없다.",
+   "support": [
+    "exhibit",
+    "commercial"
+   ],
+   "supportAmount": null,
+   "title": "맨션나인 아티스트 프로 데뷔 패키지 제1기 작가 모집",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2326"
+  },
+  {
+   "ageLimit": null,
    "announceDate": null,
    "board": "art",
    "cats": [
@@ -3862,6 +4226,42 @@
    "supportAmount": "대상 500만원, 금상 2명 100만원, 은상 5명 50만원, 동상 20명 상패, 특선 42명",
    "title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=111880"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": "2027-01-15",
+   "board": "art",
+   "cats": [
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-30",
+   "deadlineNote": "30일 18시 마감",
+   "eligibility": "대학생·휴학생, 일반인 누구나. 개인 또는 팀 참가 가능(팀 인원 제한 없음)",
+   "fit": [
+    "pixel"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "6e3a4c584a27bfce",
+   "id": "d433ed0c8e11",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "금산패드",
+   "region": "전국",
+   "relevance": 2,
+   "sources": [
+    "위비티 디자인·캐릭터",
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-15",
+   "summary": "제품 개별 포장 상자(단상자)의 여섯 면을 디자인해 기업 제품 포장에 활용하는 공모다.",
+   "support": [
+    "prize"
+   ],
+   "supportAmount": "총상금 290만원 (1등 100만원, 2등 각 50만원, 3등 각 30만원)",
+   "title": "파워그래핀동전패치 단상자 디자인 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112912"
   },
   {
    "ageLimit": null,
@@ -3904,6 +4304,121 @@
    "announceDate": null,
    "board": "art",
    "cats": [
+    "art",
+    "residency"
+   ],
+   "checkReasons": [
+    "마감일 원문 대조 실패"
+   ],
+   "confidence": "high",
+   "deadline": "2026-12-31",
+   "deadlineNote": "18시 마감",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "076b6624ae3ba5a4",
+   "id": "c89e78a11789",
+   "individualOk": null,
+   "needsCheck": true,
+   "org": "경기창작캠퍼스 (원문 주최 기관 미기재)",
+   "region": "경기",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란",
+    "아트누리 (전국 문화재단 지원사업 모음)"
+   ],
+   "startDate": "2026-12-18",
+   "summary": "2027년 정규 레지던시에 입주할 예술인을 모집하는 공고로, 경기창작캠퍼스 창작공간 입주를 지원한다.",
+   "support": [
+    "space"
+   ],
+   "supportAmount": null,
+   "title": "2027년 경기창작캠퍼스 정규 레지던시 입주예술인 모집 공고",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2347"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "residency",
+    "art"
+   ],
+   "checkReasons": [
+    "마감일 원문 대조 실패"
+   ],
+   "confidence": "medium",
+   "deadline": "2026-12-31",
+   "deadlineNote": "18시",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "ebde36e48fb0839b",
+   "id": "0bd416c275be",
+   "individualOk": null,
+   "needsCheck": true,
+   "org": "원문에 기관명 없음 (관련링크 도메인 hcf.or.kr)",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-07",
+   "summary": "2027년 입주 창작지원 프로그램의 참여 작가를 모집하는 공고다. 본문 세부 내용은 게시글에 없어 자격과 지원 내용은 관련 링크에서 확인해야 한다.",
+   "support": [
+    "space"
+   ],
+   "supportAmount": null,
+   "title": "2027년 입주 창작지원(구.2026 국내외 레지던시) 참여작가 모집 공고",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2324"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "goods",
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2026-12-31",
+   "deadlineNote": null,
+   "eligibility": "디자인에 관심 있는 누구나 (개인 및 팀 응모 가능)",
+   "fit": [
+    "pixel",
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "01a811a85fe19c59",
+   "id": "3ecdc18e17d5",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "화이트샌즈",
+   "region": "전국",
+   "relevance": 2,
+   "sources": [
+    "위비티 디자인·캐릭터"
+   ],
+   "startDate": "2026-12-17",
+   "summary": "우양산 패턴 디자인을 공모하며 수상작은 화이트샌즈 우양산 상품으로 실제 출시된다.",
+   "support": [
+    "prize",
+    "commercial"
+   ],
+   "supportAmount": "총 상금 150만원 (대상 100만원, 최우수상 50만원, 제세공과금 22% 공제 후 지급)",
+   "title": "제2회 화이트샌즈 우양산 패턴 디자인 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112959"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
     "art"
    ],
    "checkReasons": [],
@@ -3933,6 +4448,80 @@
    "supportAmount": null,
    "title": "<제5회 서울예술상> 스팍 포커스상 후보작 공모",
    "url": "https://www.scas.kr/biz/detail/498?page=1"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": "2027-03-02",
+   "board": "art",
+   "cats": [
+    "art",
+    "goods"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-05",
+   "deadlineNote": "구글폼 온라인 접수와 컨셉보드(PDF 10MB 이하) 제출",
+   "eligibility": "국내외 누구나, 개인 또는 팀, 나이·학력·전공·경력 제한 없음, 무료 참가",
+   "fit": [
+    "pixel",
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "9ccc5c3183c5079e",
+   "id": "7d89535db8f6",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "아트파이즈/(주)숨코리아",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "콘테스트코리아 미술·디자인",
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-11-20",
+   "summary": "'나를 이루는 한 조각'을 주제로 형태 제한 없는 입체 아트토이(조형물·피규어·도자 등)를 공모한다. 수상작은 갤러리 전시와 2027 글로벌 아트페어 출품 기회를 얻는다.",
+   "support": [
+    "prize",
+    "exhibit"
+   ],
+   "supportAmount": "대상 1,000만원, 최우수상 300만원, 우수상 3명 각 100만원",
+   "title": "제1회 아트파이즈 아트토이 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611210002"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-05",
+   "deadlineNote": "18시 마감. 1차·2차로 나눠 접수",
+   "eligibility": "예술인 또는 예술단체. 2026년에 서울에서 발표를 시작·종료한 프로젝트. 발표와 직접 관련된 공공지원금을 받지 않은 작품 (준비금 성격, 500만 원 이하 발표지원금, 사후지원금, 민간재원 지원금은 허용). 공모 분야는 연극, 무용, 음악, 전통, 다원, 시각",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "ed0d0a6c50dc0a86",
+   "id": "5f6e4e4855e1",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "서울문화재단 (원문 기관명 미기재, 링크 sfac.or.kr)",
+   "region": "서울",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-08-31",
+   "summary": "서울에서 2026년에 발표한 프로젝트 중 공공지원금을 받지 않은 작품을 대상으로 한 시상 공모. 공연 중심이며 시각 분야도 포함된다. 공공지원금 조건 때문에 자격 확인이 필요하다.",
+   "support": [
+    "prize"
+   ],
+   "supportAmount": "건당 1,000만 원, 총 6,000만 원 규모",
+   "title": "제5회 서울예술상 스팍 포커스상 후보작 공모",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2339"
   },
   {
    "ageLimit": "최소 23세 이상",
@@ -3972,6 +4561,77 @@
    "supportAmount": "재정 지원금 최대 600유로(제한 인원)",
    "title": "Back to Basics - Thematic Residency Program in Finland, Summer 2027",
    "url": "https://artistcommunities.org/directory/open-calls/back-basics-thematic-residency-program-finland-summer-2027"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-07",
+   "deadlineNote": null,
+   "eligibility": "대학생, 대학원생, 일반인, 외국인 참가 가능. 조각·설치는 최대 1m×1m×2m, 벽 설치는 10kg 이하 조건.",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "95f7b09a26c251b7",
+   "id": "8d9a447fffd5",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "CICA Museum",
+   "region": "전국",
+   "relevance": 2,
+   "sources": [
+    "콘테스트코리아 미술·디자인"
+   ],
+   "startDate": "2026-12-11",
+   "summary": "문자·맥락·질감을 주제로 한 국제전에 참여할 작가를 모집하며, 회화·조각·사진·영상 등 다양한 매체를 받는다. 2027년 7월 전시에 선정 작품을 올리는 방식이고 참가비는 무료다. 작품 수송비는 작가가 부담한다.",
+   "support": [
+    "exhibit"
+   ],
+   "supportAmount": null,
+   "title": "CICA 미술관 국제전 “Text-ure 2027” 공모",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110027"
+  },
+  {
+   "ageLimit": "만 19~39세",
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art",
+    "youth"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-10",
+   "deadlineNote": "접수 10일간, 공고 기간은 2026.11.20~2027.01.10",
+   "eligibility": "서울시 거주 만 19~39세 전문 청년예술인(대학생 제외), 예술활동증명 완료자, 서울 활동 포트폴리오 필요. 졸업전·타 기관 지원 전시 제외. 개인 및 단체 가능",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "64df0f0f55dc51d1",
+   "id": "e1664243d583",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "서울공예박물관",
+   "region": "서울",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2027-01-01",
+   "summary": "공예를 주제로 작업하는 서울 거주 청년 공예작가를 뽑아 쇼윈도 갤러리(3팀)와 공예별당 한옥(1팀)에서 전시 기회를 준다.",
+   "support": [
+    "exhibit"
+   ],
+   "supportAmount": null,
+   "title": "2027 서울공예박물관 시민소통 공예프로그램 〈공예동행@박물관〉 전시 작가 공모",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2275"
   },
   {
    "ageLimit": "18~35세",
@@ -4093,6 +4753,44 @@
    "announceDate": null,
    "board": "art",
    "cats": [
+    "art",
+    "youth"
+   ],
+   "checkReasons": [],
+   "confidence": "medium",
+   "deadline": "2027-01-18",
+   "deadlineNote": "18시 마감. 목록 시작일 2026-12-16과 본문 2026. 11. 16.이 다르며 본문 기준으로 적음. 1차 심사 발표는 2027년 2월 중",
+   "eligibility": "시각예술 전 분야 창작자 개인. 학부·대학원 재학생, 휴학생, 연구생, 졸업예정자 신청 가능. 1차 합격 후 재학증명서 필요. 프로그램 전 과정 참여 가능해야 함",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "faa7dfa8b148c1d4",
+   "id": "c614283d1c48",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "천만문화재단",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-11-16",
+   "summary": "시각예술 신진작가 33명을 뽑아 신작 전시와 창작지원금, 큐레이터 1:1 크리틱을 제공하는 공모. 1차는 블라인드 포트폴리오 심사, 2차는 미발표 신작을 포함한 전시 제안 심사다.",
+   "support": [
+    "prize",
+    "fund",
+    "exhibit"
+   ],
+   "supportAmount": "총 33명 선정: 천(1명) 1,000만 원, 지(2명) 각 700만 원, 해(3명) 각 500만 원, 인(27명) 각 300만 원. 선정작 신작 전시 운송·설치·홍보 지원과 창작지원금",
+   "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2341"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
     "design",
     "overseas"
    ],
@@ -4164,6 +4862,115 @@
   },
   {
    "ageLimit": null,
+   "announceDate": "2027-02-26",
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-29",
+   "deadlineNote": "공고 및 서류접수 기간 기준, 이후 1차 서류심사와 면접 진행",
+   "eligibility": "문화예술분야 개인 또는 단체 누구나 (제한 없음), 상업·정치·종교·동호회·협회전 제외",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "e25673f86b23a89a",
+   "id": "f51de7fdf1ba",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "도암갤러리",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "콘테스트코리아 미술·디자인",
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-12-15",
+   "summary": "도암갤러리 전관에서 열릴 자유주제 전시 기획안을 공모해 1팀을 선정하며, 전시공간과 부대설비, 홍보물 제작을 지원한다.",
+   "support": [
+    "space",
+    "exhibit"
+   ],
+   "supportAmount": "현금 지원 금액 미표기. 대관료·참가비·운영비 면제, 전시공간·조명 등 부대설비·설치인력·평론글·홍보 및 인쇄물 제작 지원",
+   "title": "2027 DOAM OPEN CALL: 도암갤러리 기획 공모",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160003"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-31",
+   "deadlineNote": "마감 이후 접수·수정 불가, 접수 기간 2027.01.01~2027.01.31",
+   "eligibility": "일반 부문: 대학(원)생 및 일반인, 개인 또는 2인 이내 팀 / 기업 부문(시디즈·연우)은 별도 자격 적용",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "578b78e9e2ac848d",
+   "id": "79658719ac84",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "미상 (원문 문의처 pinup@k-ida.kr)",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2027-01-01",
+   "summary": "제품, 가구, 조명, 공예 등 산업 전 분야의 컨셉 디자인을 공모하며, 출품 후 심사를 거쳐 수상작을 선정합니다.",
+   "support": [
+    "prize"
+   ],
+   "supportAmount": "Grand Prix 상금 300만원, Gold 상금 100만원(5팀 이내), Silver·Bronze 트로피·상장·도록",
+   "title": "2027 핀업컨셉디자인어워드",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2295"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "design",
+    "overseas"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-01-31",
+   "deadlineNote": "23:59 (한국시간) 마감, Regular 단계",
+   "eligibility": "국내외 학생, 신진 크리에이터, 디자이너·스튜디오·기업; 개인 또는 최대 5인 팀, 다작 가능",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "4ccaeddc867d39f5",
+   "id": "0cefadbb9888",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "IN:SENSE (원문 주최 명시 없음, 문의 support@insensedesign.com)",
+   "region": "해외",
+   "relevance": 3,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2026-11-16",
+   "summary": "감각을 주제로 한 제품·오브제 등 디자인 작품을 국제 공모하는 어워드로, 입상 시 온라인 전시와 서울 행사 초청이 따른다.",
+   "support": [
+    "prize",
+    "exhibit"
+   ],
+   "supportAmount": "Design of the Year Winner 2종 공식 뱃지, 상장, 온라인 전시, IN:SENSE SEOUL 2027 초청 (출품료 USD 90, 일반 기준)",
+   "title": "IN:SENSE Design Award 2027 — 국제 감각디자인 어워드",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2342"
+  },
+  {
+   "ageLimit": null,
    "announceDate": null,
    "board": "art",
    "cats": [
@@ -4205,6 +5012,42 @@
    "announceDate": null,
    "board": "art",
    "cats": [
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-02-03",
+   "deadlineNote": "18시 마감. 온라인 접수만 가능(이메일 제출 불가).",
+   "eligibility": "대한민국·일본 거주 대학생, 대학원생, 졸업 후 3년 이내 지원자. 개인 또는 팀(최대 2인).",
+   "fit": [
+    "pixel"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "e7ef09594881e642",
+   "id": "fff1c9db0e4b",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "롯데지주",
+   "region": "해외",
+   "relevance": 2,
+   "sources": [
+    "콘테스트코리아 미술·디자인",
+    "아트앤컬처 공모란"
+   ],
+   "startDate": "2027-01-18",
+   "summary": "롯데 그룹 6개 브랜드 중 하나를 골라 디자인 정체성을 강화하는 아이디어를 제안하는 공모다. 캐릭터, 패키지, 공간 디자인 등 주제가 다양하다.",
+   "support": [
+    "prize"
+   ],
+   "supportAmount": "총상금 6,000만원 (종합 대상 1,500만원, 그룹사 최우수 500만원 6팀, 우수 200만원 6팀, 특별상 50만원 상당 상품 6팀)",
+   "title": "LOTTE Design Challenge 2027",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110002"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
     "residency",
     "overseas",
     "art",
@@ -4237,6 +5080,42 @@
    "supportAmount": null,
    "title": "2027 Hewnoaks Summer Residency",
    "url": "https://artistcommunities.org/directory/open-calls/2027-hewnoaks-summer-residency"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": "2027-03-10",
+   "board": "art",
+   "cats": [
+    "goods",
+    "design"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-02-25",
+   "deadlineNote": "일정은 주최 측 사정에 따라 변경될 수 있음. 참가비 1분야 3만원, 2분야 6만원 유료.",
+   "eligibility": "성별·연령·학력·전공·경력 제한 없음. 참가비 납부 필요.",
+   "fit": [
+    "pixel"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "1827f35dbe9a2d05",
+   "id": "ca6a6a33b976",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "(주)스페이스피플",
+   "region": "전국",
+   "relevance": 3,
+   "sources": [
+    "콘테스트코리아 미술·디자인"
+   ],
+   "startDate": "2026-12-14",
+   "summary": "웹툰에 등장할 인물 캐릭터와 웹툰 이름을 공모한다. 캐릭터 디자인 세트와 네이밍 기획서를 온라인으로 제출하며, 생성형 AI 작업물도 허용된다. 심사에 굿즈·상품화 활용 가능성이 포함된다.",
+   "support": [
+    "prize"
+   ],
+   "supportAmount": "총상금 2,000만원 (캐릭터 대상 1,000만원, 금상 300만원, 은상 2명 각 100만원, 네이밍 500만원)",
+   "title": "(18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018"
   },
   {
    "ageLimit": null,
@@ -4346,6 +5225,41 @@
    "supportAmount": "당선작은 Buildner Medal 2027 자동 자격 취득 (Buildner 공모 수상작과 €50,000 상금 풀 공유)",
    "title": "MICROHOME 2027 Design a new concept of small-scale home",
    "url": "https://www.designboom.com/competition/microhome-2027/"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [],
+   "confidence": "high",
+   "deadline": "2027-12-31",
+   "deadlineNote": "상시 접수이며 선정 팀이 차면 조기 마감될 수 있음",
+   "eligibility": "나이·경력·학력 제한 없이 개인 또는 2인 팀, 신진·독립 작가와 한국 거주 외국인 작가 포함",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "0a7ab4f52e697cfa",
+   "id": "5da278dd3ce8",
+   "individualOk": true,
+   "needsCheck": false,
+   "org": "메타비치 양양",
+   "region": "강원",
+   "relevance": 3,
+   "sources": [
+    "콘테스트코리아 미술·디자인"
+   ],
+   "startDate": "2026-12-16",
+   "summary": "양양 설악해수욕장 앞 복합문화공간에서 시각예술 작가의 해변 전시를 상시 모집하며, 참가비와 작품 판매 수수료 없이 작가가 QR로 직접 거래하는 방식이다.",
+   "support": [
+    "exhibit"
+   ],
+   "supportAmount": null,
+   "title": "메타비치 해변 초대전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160004"
   },
   {
    "ageLimit": null,
@@ -4549,6 +5463,44 @@
    "announceDate": null,
    "board": "art",
    "cats": [
+    "art",
+    "local"
+   ],
+   "checkReasons": [
+    "마감일 없음"
+   ],
+   "confidence": "medium",
+   "deadline": null,
+   "deadlineNote": "제목은 2026년이나 첨부 파일명은 2027년도 상반기 수시대관 일정임",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "",
+   "id": "6742abb4e0a2",
+   "individualOk": null,
+   "needsCheck": true,
+   "org": "동남아트센터(원문 기관명 미확인)",
+   "region": "전국",
+   "relevance": 2,
+   "sources": [
+    "아트누리 (전국 문화재단 지원사업 모음)"
+   ],
+   "startDate": null,
+   "summary": "동남아트센터 전시홀을 상반기 수시로 대관하는 모집이며, 전시 공간을 빌려 쓰는 형태다.",
+   "support": [
+    "space"
+   ],
+   "supportAmount": null,
+   "title": "2026년 동남아트센터 상반기 수시 대관(전시홀) 모집",
+   "url": "https://artnuri.or.kr/crawler/info/view.do?key=2301170002&docid=S66716&source=%EA%B2%BD%EB%82%A8%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EC%A7%84%ED%9D%A5%EC%9B%90&seNo=001"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
     "design",
     "startup"
    ],
@@ -4658,6 +5610,44 @@
    "supportAmount": null,
    "title": "2026년 크라우드펀딩 확산사업 <크라우드펀딩 챌린지> 2차 공모(공고연장)",
    "url": "https://artnuri.or.kr/crawler/info/view.do?key=2301170002&encData=sUiBAI0l4sHqoD%2B2npmyD8KCZRuK3BLLPelAz0mYGXYPBZm1EJpnMlsBwvsh76BM"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art"
+   ],
+   "checkReasons": [
+    "마감일 없음"
+   ],
+   "confidence": "high",
+   "deadline": null,
+   "deadlineNote": "상시 접수이므로 마감일 없음. 목록의 행사기간 종료 2027-01-31 18:00은 접수 마감이 아닌 것으로 보여 적지 않음",
+   "eligibility": "조명, 조각, 설치미술, 회화, 일러스트, 사진 등 전 분야 작가. 자격 제한 문구 없음. 작가노트, 작품 이미지 5~10점, 희망 시기, 연락처 제출",
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "b541240377e03ef3",
+   "id": "f81df7483461",
+   "individualOk": true,
+   "needsCheck": true,
+   "org": "메타비치 양양",
+   "region": "강원",
+   "relevance": 2,
+   "sources": [
+    "아트앤컬처 공모란"
+   ],
+   "startDate": null,
+   "summary": "속초 설악해수욕장 해변의 실내 전시 구역과 데크에서 2~4주 단위로 여는 무료 초대전 작가 상시 모집. 조명과 조각, 설치를 포함한 전 분야를 받는다.",
+   "support": [
+    "exhibit",
+    "space"
+   ],
+   "supportAmount": "전시비 0원, 작품 판매 수수료 0원. 설악해수욕장 해변 전시 공간 제공",
+   "title": "2027 SEASON OPEN CALL · 메타비치 해변 초대전 (상시접수)",
+   "url": "https://www.art-culture.co.kr/magazine_contest/2340"
   },
   {
    "ageLimit": null,
@@ -4774,6 +5764,43 @@
    "supportAmount": null,
    "title": "2027년 오스트리아 임펄스탄츠 아틀라스 레지던시 참가 신청안내",
    "url": "https://artnuri.or.kr/crawler/info/view.do?key=2301170002&encData=sUiBAI0l4sHqoD%2B2npmyDxfggl%2BQfK4LboAEnelw3QsPBZm1EJpnMlsBwvsh76BM"
+  },
+  {
+   "ageLimit": null,
+   "announceDate": null,
+   "board": "art",
+   "cats": [
+    "art",
+    "residency"
+   ],
+   "checkReasons": [
+    "마감일 없음",
+    "AI 확신 낮음"
+   ],
+   "confidence": "low",
+   "deadline": null,
+   "deadlineNote": "첨부 참여지원서 외 일정 정보 없음",
+   "eligibility": null,
+   "fit": [
+    "yekki"
+   ],
+   "foundAt": "2026-12-22",
+   "fp": "",
+   "id": "2321e9526e33",
+   "individualOk": null,
+   "needsCheck": true,
+   "org": "지동예술샘터(원문 기관명 미확인)",
+   "region": "전국",
+   "relevance": 2,
+   "sources": [
+    "아트누리 (전국 문화재단 지원사업 모음)"
+   ],
+   "startDate": null,
+   "summary": "2027년 지동예술샘터 레지던시에 참여할 작가를 공모하며, 신청은 첨부된 참여지원서로 한다.",
+   "support": [],
+   "supportAmount": null,
+   "title": "2027년 지동예술샘터 레지던시 프로그램 참여작가 공모",
+   "url": "https://artnuri.or.kr/crawler/info/view.do?key=2301170002&docid=S66710&source=%EC%88%98%EC%9B%90%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8&seNo=001"
   },
   {
    "ageLimit": null,
@@ -5151,5 +6178,5 @@
    "url": "https://www.hcf.or.kr/hcf/1051?action-value=f567dad05dbd77dee4d3e3b7c43b4548&action=read"
   }
  ],
- "updatedAt": "2026-11-20 13:31"
+ "updatedAt": "2026-12-22 15:53"
 }
