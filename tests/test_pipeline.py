@@ -1,7 +1,9 @@
 """Offline tests: no network, no API. Run with `pytest -q`."""
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 import json
+
+import pytest
 
 from radar import run as runmod
 from radar.collect import extract_links, keyword_match
@@ -9,6 +11,18 @@ from radar.detail import page_text
 from radar.fetch import Page, FetchError, decode
 from radar.store import Store, normalize_url, title_key
 from radar.validate import clean, date_in_text
+
+
+class _FixedNow(datetime):
+    @classmethod
+    def now(cls, tz=None):
+        return cls(2026, 11, 5, 9, 0, tzinfo=tz)
+
+
+@pytest.fixture(autouse=True)
+def _fixed_today(monkeypatch):
+    # 시험용 공고의 마감일(2026-11-20)이 지나면 시험이 저절로 깨져 매일 수집이 멈추므로 '오늘'을 고정합니다.
+    monkeypatch.setattr(runmod, "datetime", _FixedNow)
 
 LIST_HTML = """<html><body><nav><a href="/login">로그인</a></nav>
 <table><tr><td><a href="/board/view.do?pblancId=PB001&page=2">2026 수원시 관광기념품 공모전 개최 안내</a></td></tr>
